@@ -1,0 +1,880 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Gestures and their categories &#8212; elise_prompt</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=a2693998"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'gestures';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Dashboards" href="dashboards.html" />
+    <link rel="prev" title="Cleaning" href="cleaning.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+    <meta name="docbuild:last-update" content="2026-12-07"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">elise_prompt</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">Usage</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Methods</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="data.html">Data: Motive exports of the PROMPT sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cleaning.html">Cleaning</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Gestures and their categories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="dashboards.html">Dashboards</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sonification.html">Sonification</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="tutorials/01_take_overview.html">Overview of a take</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/02_gesture_catalog.html">Gesture catalog of all the sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/03_sonification.html">Listening to a take</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Outlook</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="roadmap.html">Roadmap</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="api.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.BODY.html">BODY</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.PARENT.html">PARENT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.LINKS.html">LINKS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.EFFECTORS.html">EFFECTORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.side.html">side</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.anonymize.html">anonymize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.export_avatars.html">export_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.list_avatars.html">list_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.read_header.html">read_header</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.read_take.html">read_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.to_frame.html">to_frame</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.list_takes.html">list_takes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.metadata_template.html">metadata_template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.clean.html">clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.lost_mask.html">lost_mask</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.quality_report.html">quality_report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.quaternion_continuity.html">quaternion_continuity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.smooth.html">smooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.trim.html">trim</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.window_length.html">window_length</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.process_take.html">process_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.Take.html">Take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.html">features</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.angular_speed.html">angular_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.derivative.html">derivative</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.dominant_frequency.html">dominant_frequency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.facing.html">facing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.frame_rate.html">frame_rate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.interpersonal_distance.html">interpersonal_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.kinematics.html">kinematics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.quantity_of_motion.html">quantity_of_motion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.summary.html">summary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.synchrony.html">synchrony</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.action_type.html">action_type</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.catalog.html">catalog</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.cluster_gestures.html">cluster_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.describe.html">describe</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.detect_gestures.html">detect_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.function_hint.html">function_hint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.segment.html">segment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.shape.html">shape</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.catalog_dashboard.html">catalog_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.category_figure.html">category_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.floor_figure.html">floor_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.group_sync_figure.html">group_sync_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.qom_figure.html">qom_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.skeleton_animation.html">skeleton_animation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.pluck.html">pluck</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.quantize.html">quantize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.build_site.html">build_site</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.student_codes.html">student_codes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.categories.html">categories</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.chronophotography.html">chronophotography</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.floor.html">floor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.hand_paths.html">hand_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.qom.html">qom</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.set_style.html">set_style</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.spectrogram.html">spectrogram</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.synchrony.html">synchrony</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.timeline.html">timeline</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.cli.main.html">main</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt/edit/main/docs/source/gestures.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt/issues/new?title=Issue%20on%20page%20%2Fgestures.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/gestures.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Gestures and their categories</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#segmentation">Segmentation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#descriptors">Descriptors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#categories-from-musicology">Categories from musicology</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#action-type-energy-profile-schaeffer-godoy">Action type: energy profile (Schaeffer, Godøy)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#shape-kinematic-form">Shape: kinematic form</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#function-jensenius-et-al-2010-cadoz-1988-delalande-1988">Function (Jensenius et al., 2010; Cadoz, 1988; Delalande, 1988)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#frequency-recurring-and-original-gestures">Frequency: recurring and original gestures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="gestures-and-their-categories">
+<h1>Gestures and their categories<a class="headerlink" href="#gestures-and-their-categories" title="Link to this heading">#</a></h1>
+<section id="segmentation">
+<h2>Segmentation<a class="headerlink" href="#segmentation" title="Link to this heading">#</a></h2>
+<p>A gesture is a movement unit of an effector between two pauses. For each avatar and effector (left and right hands,
+head, left and right feet), <a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.detect_gestures.html#elise_prompt.gestures.detect_gestures" title="elise_prompt.gestures.detect_gestures"><code class="xref py py-func docutils literal notranslate"><span class="pre">detect_gestures()</span></code></a> computes the speed of the effector relative
+to the body (the hands relative to the chest, the head relative to the hips), so that walking or turning does not count
+as a gesture, and segments it with two thresholds (hysteresis): a gesture starts where the speed exceeds <code class="docutils literal notranslate"><span class="pre">on</span></code> and extends
+both ways while it stays above <code class="docutils literal notranslate"><span class="pre">off</span></code>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>effector</p></th>
+<th class="head"><p>reference</p></th>
+<th class="head"><p>on (m/s)</p></th>
+<th class="head"><p>off (m/s)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>LHand, RHand</p></td>
+<td><p>Chest</p></td>
+<td><p>0.30</p></td>
+<td><p>0.15</p></td>
+</tr>
+<tr class="row-odd"><td><p>Head</p></td>
+<td><p>Hip</p></td>
+<td><p>0.20</p></td>
+<td><p>0.10</p></td>
+</tr>
+<tr class="row-even"><td><p>LFoot, RFoot</p></td>
+<td><p>room</p></td>
+<td><p>0.35</p></td>
+<td><p>0.18</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Gestures separated by less than 0.1 s are merged and those shorter than 0.15 s dropped. The thresholds are a first
+guess: they should be tuned on a few annotated minutes of video (see the roadmap).</p>
+</section>
+<section id="descriptors">
+<h2>Descriptors<a class="headerlink" href="#descriptors" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>descriptor</p></th>
+<th class="head"><p>definition</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">duration</span></code>, <code class="docutils literal notranslate"><span class="pre">start</span></code>, <code class="docutils literal notranslate"><span class="pre">end</span></code></p></td>
+<td><p>s</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">peak_speed</span></code>, <code class="docutils literal notranslate"><span class="pre">mean_speed</span></code></p></td>
+<td><p>m/s, relative to the reference bone</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">peak_position</span></code></p></td>
+<td><p>time of the peak speed over the duration (0: start, 1: end)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">n_peaks</span></code></p></td>
+<td><p>number of speed peaks (prominence &gt; 30 % of the maximum)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">path_length</span></code>, <code class="docutils literal notranslate"><span class="pre">displacement</span></code></p></td>
+<td><p>length of the path and distance between start and end, in the body frame (m)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">straightness</span></code></p></td>
+<td><p>displacement / path length (1: straight line, 0: back to the start)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">height</span></code></p></td>
+<td><p>mean height relative to the chest (m)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">extension</span></code>, <code class="docutils literal notranslate"><span class="pre">extension_change</span></code></p></td>
+<td><p>mean distance to the chest, and its change between start and end (m)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">vertical_share</span></code>, <code class="docutils literal notranslate"><span class="pre">front_share</span></code></p></td>
+<td><p>share of the path along the vertical and the front axes</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">smoothness</span></code></p></td>
+<td><p>log dimensionless jerk (Hogan and Sternad, 2009): higher is smoother</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">bimanual</span></code></p></td>
+<td><p>correlation with the speed of the other hand (hands only)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The body frame turns with the student: <code class="docutils literal notranslate"><span class="pre">front</span></code> is perpendicular to the shoulders, <code class="docutils literal notranslate"><span class="pre">up</span></code> is vertical
+(<a class="reference internal" href="elise_prompt%20API/elise_prompt.features.body_coordinates.html#elise_prompt.features.body_coordinates" title="elise_prompt.features.body_coordinates"><code class="xref py py-func docutils literal notranslate"><span class="pre">body_coordinates()</span></code></a>).</p>
+</section>
+<section id="categories-from-musicology">
+<h2>Categories from musicology<a class="headerlink" href="#categories-from-musicology" title="Link to this heading">#</a></h2>
+<p>The categories proposed here are built on the gesture typologies of musicology. Three of them can be computed from the
+motion alone; the others need the sound, the interface or the videos.</p>
+<section id="action-type-energy-profile-schaeffer-godoy">
+<h3>Action type: energy profile (Schaeffer, Godøy)<a class="headerlink" href="#action-type-energy-profile-schaeffer-godoy" title="Link to this heading">#</a></h3>
+<p>Godøy (2006) transposes Schaeffer’s typology of sound objects (<em>impulsion</em>, <em>entretien</em>, <em>itération</em>) to the gestures
+that produce or follow them. It is computed for every gesture (<code class="docutils literal notranslate"><span class="pre">action</span></code>):</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>category</p></th>
+<th class="head"><p>criterion</p></th>
+<th class="head"><p>examples</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>impulsive</strong></p></td>
+<td><p>short (&lt; 0.5 s) or peak speed early and much higher than the mean</p></td>
+<td><p>hit, tap, pluck, short pointing</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>sustained</strong></p></td>
+<td><p>continuous energy, single peak</p></td>
+<td><p>bowing, sliding, slow tracing, swell</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>iterative</strong></p></td>
+<td><p>at least three pulses faster than 1 per second</p></td>
+<td><p>tremolo, shaking, rubbing, rocking on the beat</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="shape-kinematic-form">
+<h3>Shape: kinematic form<a class="headerlink" href="#shape-kinematic-form" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">shape</span></code>: <em>stroke</em> (displacement under 10 cm), <em>reach</em> and <em>retract</em> (straight, away from or toward the chest), <em>raise</em>
+and <em>lower</em> (straight, mostly vertical), <em>tracing</em> (long curved path), <em>oscillation</em> (back and forth in place) or <em>free</em>.</p>
+</section>
+<section id="function-jensenius-et-al-2010-cadoz-1988-delalande-1988">
+<h3>Function (Jensenius et al., 2010; Cadoz, 1988; Delalande, 1988)<a class="headerlink" href="#function-jensenius-et-al-2010-cadoz-1988-delalande-1988" title="Link to this heading">#</a></h3>
+<p>The functional typology of Jensenius et al. (2010) is the reference of the field:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>function</p></th>
+<th class="head"><p>definition</p></th>
+<th class="head"><p>sub-categories</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>sound-producing</strong></p></td>
+<td><p>gestures that produce or modify the sound (Delalande’s <em>effective</em> gestures)</p></td>
+<td><p><em>excitation</em>, instantaneous or continuous; <em>modification</em>, parametric or structural; <em>selection</em> (Cadoz, 1988; Cadoz and Wanderley, 2000)</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>sound-facilitating</strong></p></td>
+<td><p>gestures that support the sound-producing ones (Delalande’s <em>accompanying</em> gestures)</p></td>
+<td><p><em>support</em> (preparation, follow-through), <em>phrasing</em> (marking the phrases), <em>entrained</em> (body following the beat)</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>sound-accompanying</strong></p></td>
+<td><p>gestures that follow the sound without producing it</p></td>
+<td><p>dancing, air-playing, tracing the melodic contour</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>communicative</strong></p></td>
+<td><p>gestures directed to the others</p></td>
+<td><p><em>endogenous</em> (for oneself), <em>exogenous</em> (to the other musicians or the audience): cues, glances, pointing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The function of a gesture depends on the interface and on the sound, which are not in the motion files: the column
+<code class="docutils literal notranslate"><span class="pre">function_hint</span></code> is therefore only a <strong>candidate</strong>, from simple rules
+(<a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.function_hint.html#elise_prompt.gestures.function_hint" title="elise_prompt.gestures.function_hint"><code class="xref py py-func docutils literal notranslate"><span class="pre">function_hint()</span></code></a>): hands above the head or wide reaches are <em>communicative</em>; impulsive,
+iterative and small gestures in the playing space are <em>sound-producing</em> (excitation); slow sustained and tracing
+gestures are <em>sound-accompanying</em>; the remaining hand gestures (reaches, retracts, raises: preparation) and the head
+gestures are <em>sound-facilitating</em>; iterative foot gestures (tapping the beat) are <em>sound-accompanying</em>. These hints are
+meant to be checked against the videos and corrected, and the rules tuned for each interface (e.g. a hand above the head
+is sound-producing on a vertical interface).</p>
+</section>
+</section>
+<section id="frequency-recurring-and-original-gestures">
+<h2>Frequency: recurring and original gestures<a class="headerlink" href="#frequency-recurring-and-original-gestures" title="Link to this heading">#</a></h2>
+<p><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.cluster_gestures.html#elise_prompt.gestures.cluster_gestures" title="elise_prompt.gestures.cluster_gestures"><code class="xref py py-func docutils literal notranslate"><span class="pre">cluster_gestures()</span></code></a> clusters the gestures of each effector family (k-means on the
+standardized descriptors) over one or several takes. Each cluster is labeled from its share of the family:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>frequency</p></th>
+<th class="head"><p>share of the family</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>recurring</strong></p></td>
+<td><p>≥ 15 %</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>occasional</strong></p></td>
+<td><p>5 to 15 %</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>rare</strong></p></td>
+<td><p>&lt; 5 %</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The gestures farther from their cluster centroid than 97 % of the family are flagged as <strong>original</strong>: they are the
+first to look at in the videos. <a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.catalog.html#elise_prompt.gestures.catalog" title="elise_prompt.gestures.catalog"><code class="xref py py-func docutils literal notranslate"><span class="pre">catalog()</span></code></a> counts the gestures by any combination of
+categories, e.g. <code class="docutils literal notranslate"><span class="pre">catalog(g,</span> <span class="pre">by=('interface',</span> <span class="pre">'function_hint'))</span></code> for the classification by interface.</p>
+</section>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Cadoz, C. (1988). Instrumental gesture and musical composition. <em>Proceedings of the ICMC</em>, Köln.</p></li>
+<li><p>Cadoz, C. and Wanderley, M. M. (2000). Gesture-music. In M. M. Wanderley and M. Battier (eds.), <em>Trends in Gestural
+Control of Music</em>, IRCAM.</p></li>
+<li><p>Delalande, F. (1988). La gestique de Gould: éléments pour une sémiologie du geste musical. In G. Guertin (ed.),
+<em>Glenn Gould pluriel</em>, Louise Courteau.</p></li>
+<li><p>Godøy, R. I. (2006). Gestural-sonorous objects: embodied extensions of Schaeffer’s conceptual apparatus.
+<em>Organised Sound</em>, 11(2), 149-157.</p></li>
+<li><p>Hogan, N. and Sternad, D. (2009). Sensitivity of smoothness measures to movement duration, amplitude, and arrests.
+<em>Journal of Motor Behavior</em>, 41(6), 529-534.</p></li>
+<li><p>Jensenius, A. R., Wanderley, M. M., Godøy, R. I. and Leman, M. (2010). Musical gestures: concepts and methods in
+research. In R. I. Godøy and M. Leman (eds.), <em>Musical Gestures: Sound, Movement, and Meaning</em>, Routledge.</p></li>
+<li><p>Leman, M. (2008). <em>Embodied Music Cognition and Mediation Technology</em>. MIT Press.</p></li>
+<li><p>Schaeffer, P. (1966). <em>Traité des objets musicaux</em>. Seuil.</p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="cleaning.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Cleaning</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="dashboards.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Dashboards</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#segmentation">Segmentation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#descriptors">Descriptors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#categories-from-musicology">Categories from musicology</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#action-type-energy-profile-schaeffer-godoy">Action type: energy profile (Schaeffer, Godøy)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#shape-kinematic-form">Shape: kinematic form</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#function-jensenius-et-al-2010-cadoz-1988-delalande-1988">Function (Jensenius et al., 2010; Cadoz, 1988; Delalande, 1988)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#frequency-recurring-and-original-gestures">Frequency: recurring and original gestures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  
+  <div class="tocsection editthispage">
+    <a href="https://github.com/Tristanovsk/elise_prompt/edit/main/docs/source/gestures.md">
+      <i class="fa-solid fa-pencil"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tristan Harmel
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Tristan Harmel.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    <p class="last-updated">
+  Last updated on 2026-12-07.
+  <br/>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

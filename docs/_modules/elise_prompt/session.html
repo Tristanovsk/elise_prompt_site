@@ -1,0 +1,690 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>elise_prompt.session &#8212; elise_prompt</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../_static/documentation_options.js?v=a2693998"></script>
+    <script src="../../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/elise_prompt/session';</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+    <meta name="docbuild:last-update" content="2026-12-07"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">elise_prompt</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usage.html">Usage</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Methods</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../data.html">Data: Motive exports of the PROMPT sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../cleaning.html">Cleaning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../gestures.html">Gestures and their categories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../dashboards.html">Dashboards</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../sonification.html">Sonification</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/01_take_overview.html">Overview of a take</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/02_gesture_catalog.html">Gesture catalog of all the sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/03_sonification.html">Listening to a take</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Outlook</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../roadmap.html">Roadmap</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../api.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.BODY.html">BODY</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.PARENT.html">PARENT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.LINKS.html">LINKS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.EFFECTORS.html">EFFECTORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.side.html">side</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.anonymize.html">anonymize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.export_avatars.html">export_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.list_avatars.html">list_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.read_header.html">read_header</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.read_take.html">read_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.to_frame.html">to_frame</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.list_takes.html">list_takes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.metadata_template.html">metadata_template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.clean.html">clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.lost_mask.html">lost_mask</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.quality_report.html">quality_report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.quaternion_continuity.html">quaternion_continuity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.smooth.html">smooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.trim.html">trim</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.window_length.html">window_length</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.process_take.html">process_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.Take.html">Take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.html">features</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.angular_speed.html">angular_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.derivative.html">derivative</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.dominant_frequency.html">dominant_frequency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.facing.html">facing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.frame_rate.html">frame_rate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.interpersonal_distance.html">interpersonal_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.kinematics.html">kinematics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.quantity_of_motion.html">quantity_of_motion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.summary.html">summary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.synchrony.html">synchrony</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.action_type.html">action_type</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.catalog.html">catalog</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.cluster_gestures.html">cluster_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.describe.html">describe</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.detect_gestures.html">detect_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.function_hint.html">function_hint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.segment.html">segment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.shape.html">shape</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.catalog_dashboard.html">catalog_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.category_figure.html">category_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.floor_figure.html">floor_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.group_sync_figure.html">group_sync_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.qom_figure.html">qom_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.skeleton_animation.html">skeleton_animation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.pluck.html">pluck</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.quantize.html">quantize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.build_site.html">build_site</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.student_codes.html">student_codes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.categories.html">categories</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.chronophotography.html">chronophotography</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.floor.html">floor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.hand_paths.html">hand_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.qom.html">qom</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.set_style.html">set_style</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.spectrogram.html">spectrogram</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.synchrony.html">synchrony</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.timeline.html">timeline</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.cli.main.html">main</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt/issues/new?title=Issue%20on%20page%20%2F_modules/elise_prompt/session.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for elise_prompt.session</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot;Session metadata: take names, list of the takes and table of the students.</span>
+
+<span class="sd">The Motive files only hold the avatar names (usually the students&#39; first names).</span>
+<span class="sd">The other information (session instructions, interface played by each student)</span>
+<span class="sd">is kept in a metadata table that the user fills in, created by</span>
+<span class="sd">:func:`metadata_template`:</span>
+
+<span class="sd">============== ============================================================</span>
+<span class="sd">column         content</span>
+<span class="sd">============== ============================================================</span>
+<span class="sd">take           take name (``Take 2026-01-22 12_11_Groupe1_Impro1``)</span>
+<span class="sd">date           date of the take (from its name)</span>
+<span class="sd">time           start time of the take (from its name)</span>
+<span class="sd">group          group of students (``Groupe1``)</span>
+<span class="sd">label          label of the take (``Impro1``, ``decouverte``...)</span>
+<span class="sd">avatar         name of the skeleton in Motive</span>
+<span class="sd">student        first name of the student (default: the avatar name)</span>
+<span class="sd">interface      musical interface played by the student</span>
+<span class="sd">instructions   instructions given for the take</span>
+<span class="sd">notes          free notes</span>
+<span class="sd">============== ============================================================</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">paths</span>
+
+<span class="n">TAKE_PATTERN</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span>
+    <span class="sa">r</span><span class="s1">&#39;Take (?P&lt;date&gt;\d</span><span class="si">{4}</span><span class="s1">-\d</span><span class="si">{2}</span><span class="s1">-\d</span><span class="si">{2}</span><span class="s1">) (?P&lt;hour&gt;\d{1,2})_(?P&lt;minute&gt;\d</span><span class="si">{2}</span><span class="s1">)_?(?P&lt;rest&gt;.*)&#39;</span><span class="p">)</span>
+
+<span class="n">METADATA_COLUMNS</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;take&#39;</span><span class="p">,</span> <span class="s1">&#39;date&#39;</span><span class="p">,</span> <span class="s1">&#39;time&#39;</span><span class="p">,</span> <span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">,</span> <span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="s1">&#39;student&#39;</span><span class="p">,</span>
+                    <span class="s1">&#39;interface&#39;</span><span class="p">,</span> <span class="s1">&#39;instructions&#39;</span><span class="p">,</span> <span class="s1">&#39;notes&#39;</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="parse_take_name">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.session.parse_take_name.html#elise_prompt.session.parse_take_name">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">parse_take_name</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Split a take name into date, time, group and label.</span>
+
+<span class="sd">    ``Take 2026-01-22 14_04_Groupe2_Impro_1`` gives date ``2026-01-22``, time</span>
+<span class="sd">    ``14:04``, group ``Groupe2`` and label ``Impro_1``.</span>
+
+<span class="sd">    The take name is used rather than the ``Capture Start Time`` of the header,</span>
+<span class="sd">    which is written on a 12-hour clock without AM/PM.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">name</span><span class="p">))</span><span class="o">.</span><span class="n">stem</span> <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">name</span><span class="p">)</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s1">&#39;.csv&#39;</span><span class="p">)</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="n">name</span><span class="p">,</span> <span class="s1">&#39;date&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;time&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;group&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">}</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="n">TAKE_PATTERN</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">m</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">out</span>
+    <span class="n">out</span><span class="p">[</span><span class="s1">&#39;date&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">m</span><span class="p">[</span><span class="s1">&#39;date&#39;</span><span class="p">]</span>
+    <span class="n">out</span><span class="p">[</span><span class="s1">&#39;time&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s1">&#39;hour&#39;</span><span class="p">])</span><span class="si">:</span><span class="s2">02d</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">m</span><span class="p">[</span><span class="s1">&#39;minute&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span>
+    <span class="n">rest</span> <span class="o">=</span> <span class="n">m</span><span class="p">[</span><span class="s1">&#39;rest&#39;</span><span class="p">]</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;(?P&lt;group&gt;(?:Groupe|Group|G)\s*\d+)_?(?P&lt;label&gt;.*)&#39;</span><span class="p">,</span> <span class="n">rest</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">IGNORECASE</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">:</span>
+        <span class="n">out</span><span class="p">[</span><span class="s1">&#39;group&#39;</span><span class="p">],</span> <span class="n">out</span><span class="p">[</span><span class="s1">&#39;label&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;group&#39;</span><span class="p">],</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;label&#39;</span><span class="p">]</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">out</span><span class="p">[</span><span class="s1">&#39;label&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">rest</span>
+    <span class="k">return</span> <span class="n">out</span></div>
+
+
+
+<div class="viewcode-block" id="list_takes">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.session.list_takes.html#elise_prompt.session.list_takes">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">list_takes</span><span class="p">(</span><span class="n">data_dir</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">read_headers</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Table of the Motive CSV exports of a directory.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    data_dir : str or Path, optional</span>
+<span class="sd">        Default :data:`elise_prompt.paths.DATA_DIR`.</span>
+<span class="sd">    read_headers : bool</span>
+<span class="sd">        Also read the header of each file (frame rate, duration, avatars).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pandas.DataFrame</span>
+<span class="sd">        One row per take, sorted by date and time.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">.io</span><span class="w"> </span><span class="kn">import</span> <span class="n">read_header</span>
+
+    <span class="n">data_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">data_dir</span> <span class="ow">or</span> <span class="n">paths</span><span class="o">.</span><span class="n">DATA_DIR</span><span class="p">)</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">data_dir</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">&#39;Take *.csv&#39;</span><span class="p">)):</span>
+        <span class="n">info</span> <span class="o">=</span> <span class="n">parse_take_name</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">stem</span><span class="p">)</span>
+        <span class="n">row</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;take&#39;</span><span class="p">:</span> <span class="n">info</span><span class="p">[</span><span class="s1">&#39;name&#39;</span><span class="p">],</span> <span class="s1">&#39;date&#39;</span><span class="p">:</span> <span class="n">info</span><span class="p">[</span><span class="s1">&#39;date&#39;</span><span class="p">],</span> <span class="s1">&#39;time&#39;</span><span class="p">:</span> <span class="n">info</span><span class="p">[</span><span class="s1">&#39;time&#39;</span><span class="p">],</span>
+               <span class="s1">&#39;group&#39;</span><span class="p">:</span> <span class="n">info</span><span class="p">[</span><span class="s1">&#39;group&#39;</span><span class="p">],</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="n">info</span><span class="p">[</span><span class="s1">&#39;label&#39;</span><span class="p">],</span> <span class="s1">&#39;path&#39;</span><span class="p">:</span> <span class="n">path</span><span class="p">,</span>
+               <span class="s1">&#39;size_MB&#39;</span><span class="p">:</span> <span class="n">path</span><span class="o">.</span><span class="n">stat</span><span class="p">()</span><span class="o">.</span><span class="n">st_size</span> <span class="o">/</span> <span class="mf">1e6</span><span class="p">}</span>
+        <span class="k">if</span> <span class="n">read_headers</span><span class="p">:</span>
+            <span class="n">meta</span><span class="p">,</span> <span class="n">cols</span> <span class="o">=</span> <span class="n">read_header</span><span class="p">(</span><span class="n">path</span><span class="p">)</span>
+            <span class="n">rate</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">meta</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;Export Frame Rate&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="s1">&#39;nan&#39;</span><span class="p">)))</span>
+            <span class="n">nframes</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">meta</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;Total Exported Frames&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="s1">&#39;nan&#39;</span><span class="p">)))</span>
+            <span class="n">bones</span> <span class="o">=</span> <span class="n">cols</span><span class="p">[</span><span class="n">cols</span><span class="o">.</span><span class="n">type</span> <span class="o">==</span> <span class="s1">&#39;Bone&#39;</span><span class="p">]</span>
+            <span class="n">row</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">frame_rate</span><span class="o">=</span><span class="n">rate</span><span class="p">,</span> <span class="n">n_frames</span><span class="o">=</span><span class="n">nframes</span><span class="p">,</span> <span class="n">duration_s</span><span class="o">=</span><span class="n">nframes</span> <span class="o">/</span> <span class="n">rate</span><span class="p">,</span>
+                       <span class="n">avatars</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="nb">dict</span><span class="o">.</span><span class="n">fromkeys</span><span class="p">(</span><span class="n">bones</span><span class="o">.</span><span class="n">avatar</span><span class="p">)),</span>
+                       <span class="n">n_unlabeled</span><span class="o">=</span><span class="nb">int</span><span class="p">(</span><span class="n">cols</span><span class="o">.</span><span class="n">name</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">&#39;Unlabeled&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span>
+        <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">([</span><span class="s1">&#39;date&#39;</span><span class="p">,</span> <span class="s1">&#39;time&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="metadata_template">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.session.metadata_template.html#elise_prompt.session.metadata_template">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">metadata_template</span><span class="p">(</span><span class="n">data_dir</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">out_csv</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Create the metadata table (one row per take and avatar) to fill in.</span>
+
+<span class="sd">    An existing file is not overwritten: the rows of new takes are appended.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pandas.DataFrame</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">takes</span> <span class="o">=</span> <span class="n">list_takes</span><span class="p">(</span><span class="n">data_dir</span><span class="p">)</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">takes</span><span class="o">.</span><span class="n">itertuples</span><span class="p">():</span>
+        <span class="k">for</span> <span class="n">avatar</span> <span class="ow">in</span> <span class="n">t</span><span class="o">.</span><span class="n">avatars</span><span class="p">:</span>
+            <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">take</span><span class="o">=</span><span class="n">t</span><span class="o">.</span><span class="n">take</span><span class="p">,</span> <span class="n">date</span><span class="o">=</span><span class="n">t</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="n">t</span><span class="o">.</span><span class="n">time</span><span class="p">,</span> <span class="n">group</span><span class="o">=</span><span class="n">t</span><span class="o">.</span><span class="n">group</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">t</span><span class="o">.</span><span class="n">label</span><span class="p">,</span>
+                             <span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">,</span> <span class="n">student</span><span class="o">=</span><span class="n">avatar</span><span class="p">,</span> <span class="n">interface</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">instructions</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">notes</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">))</span>
+    <span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="n">METADATA_COLUMNS</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">out_csv</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">out_csv</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">out_csv</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">out_csv</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+            <span class="n">old</span> <span class="o">=</span> <span class="n">load_metadata</span><span class="p">(</span><span class="n">out_csv</span><span class="p">)</span>
+            <span class="n">key</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">old</span><span class="p">[</span><span class="s1">&#39;take&#39;</span><span class="p">],</span> <span class="n">old</span><span class="o">.</span><span class="n">avatar</span><span class="p">))</span>
+            <span class="n">new</span> <span class="o">=</span> <span class="n">table</span><span class="p">[[(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">key</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">table</span><span class="p">[</span><span class="s1">&#39;take&#39;</span><span class="p">],</span> <span class="n">table</span><span class="o">.</span><span class="n">avatar</span><span class="p">)]]</span>
+            <span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">old</span><span class="p">,</span> <span class="n">new</span><span class="p">],</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="n">table</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">out_csv</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">table</span></div>
+
+
+
+<div class="viewcode-block" id="load_metadata">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.session.load_metadata.html#elise_prompt.session.load_metadata">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">load_metadata</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Read the metadata table (default :data:`elise_prompt.paths.METADATA_FILE`).&quot;&quot;&quot;</span>
+    <span class="n">path</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">path</span> <span class="ow">or</span> <span class="n">paths</span><span class="o">.</span><span class="n">METADATA_FILE</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span> <span class="n">keep_default_na</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="attach_metadata">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.session.attach_metadata.html#elise_prompt.session.attach_metadata">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">attach_metadata</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">metadata</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Add the student, interface and instructions of a take to a Dataset.</span>
+
+<span class="sd">    ``student`` and ``interface`` become coordinates along ``avatar``; the</span>
+<span class="sd">    instructions of the take go to the attributes.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">take</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;take_name&#39;</span><span class="p">)</span>
+    <span class="n">sel</span> <span class="o">=</span> <span class="n">metadata</span><span class="p">[</span><span class="n">metadata</span><span class="p">[</span><span class="s1">&#39;take&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">take</span><span class="p">]</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s1">&#39;avatar&#39;</span><span class="p">)</span>
+    <span class="n">avatars</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">avatar</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">assign_coords</span><span class="p">(</span>
+        <span class="n">student</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="p">[</span><span class="n">sel</span><span class="o">.</span><span class="n">student</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span> <span class="ow">or</span> <span class="n">a</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">avatars</span><span class="p">]),</span>
+        <span class="n">interface</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="p">[</span><span class="n">sel</span><span class="o">.</span><span class="n">interface</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">avatars</span><span class="p">]))</span>
+    <span class="n">instructions</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">sel</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;instructions&#39;</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">dtype</span><span class="o">=</span><span class="nb">str</span><span class="p">))</span><span class="o">.</span><span class="n">unique</span><span class="p">()</span> <span class="k">if</span> <span class="n">i</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">instructions</span><span class="p">:</span>
+        <span class="n">out</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">&#39;instructions&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39; | &#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">instructions</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">out</span></div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tristan Harmel
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Tristan Harmel.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    <p class="last-updated">
+  Last updated on 2026-12-07.
+  <br/>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

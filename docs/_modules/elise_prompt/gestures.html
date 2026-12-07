@@ -1,0 +1,899 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>elise_prompt.gestures &#8212; elise_prompt</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../_static/documentation_options.js?v=a2693998"></script>
+    <script src="../../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/elise_prompt/gestures';</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+    <meta name="docbuild:last-update" content="2026-12-07"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">elise_prompt</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usage.html">Usage</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Methods</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../data.html">Data: Motive exports of the PROMPT sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../cleaning.html">Cleaning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../gestures.html">Gestures and their categories</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../dashboards.html">Dashboards</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../sonification.html">Sonification</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/01_take_overview.html">Overview of a take</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/02_gesture_catalog.html">Gesture catalog of all the sessions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/03_sonification.html">Listening to a take</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Outlook</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../roadmap.html">Roadmap</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../api.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.BODY.html">BODY</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.PARENT.html">PARENT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.LINKS.html">LINKS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.EFFECTORS.html">EFFECTORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.skeleton.side.html">side</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.anonymize.html">anonymize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.export_avatars.html">export_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.list_avatars.html">list_avatars</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.read_header.html">read_header</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.read_take.html">read_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.io.to_frame.html">to_frame</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.list_takes.html">list_takes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.metadata_template.html">metadata_template</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.clean.html">clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.lost_mask.html">lost_mask</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.quality_report.html">quality_report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.quaternion_continuity.html">quaternion_continuity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.smooth.html">smooth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.trim.html">trim</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.clean.window_length.html">window_length</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.process_take.html">process_take</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.pipeline.Take.html">Take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.html">features</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.angular_speed.html">angular_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.derivative.html">derivative</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.dominant_frequency.html">dominant_frequency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.facing.html">facing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.frame_rate.html">frame_rate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.interpersonal_distance.html">interpersonal_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.kinematics.html">kinematics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.quantity_of_motion.html">quantity_of_motion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.summary.html">summary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.features.synchrony.html">synchrony</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.action_type.html">action_type</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.catalog.html">catalog</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.cluster_gestures.html">cluster_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.describe.html">describe</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.detect_gestures.html">detect_gestures</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.function_hint.html">function_hint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.segment.html">segment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.gestures.shape.html">shape</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.catalog_dashboard.html">catalog_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.category_figure.html">category_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.floor_figure.html">floor_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.group_sync_figure.html">group_sync_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.qom_figure.html">qom_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.skeleton_animation.html">skeleton_animation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.pluck.html">pluck</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.quantize.html">quantize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.build_site.html">build_site</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.site.student_codes.html">student_codes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.categories.html">categories</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.chronophotography.html">chronophotography</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.floor.html">floor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.hand_paths.html">hand_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.qom.html">qom</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.set_style.html">set_style</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.spectrogram.html">spectrogram</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.synchrony.html">synchrony</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.figures.timeline.html">timeline</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../elise_prompt%20API/elise_prompt.cli.main.html">main</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Tristanovsk/elise_prompt/issues/new?title=Issue%20on%20page%20%2F_modules/elise_prompt/gestures.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for elise_prompt.gestures</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot;Segmentation of the gestures, kinematic descriptors and musicological categories.</span>
+
+<span class="sd">A gesture is a movement unit of an effector (hand, head, foot) between two</span>
+<span class="sd">pauses: it is detected on the effector speed relative to the body (the</span>
+<span class="sd">locomotion of the student is removed), with two thresholds (hysteresis).</span>
+
+<span class="sd">Each gesture is then described (duration, peak and mean speed, path,</span>
+<span class="sd">straightness, number of velocity peaks, height and extension in the body frame,</span>
+<span class="sd">smoothness) and given three kinds of labels:</span>
+
+<span class="sd">``action_type``</span>
+<span class="sd">    the energy profile of the gesture after Schaeffer&#39;s typology of sound objects</span>
+<span class="sd">    as applied to gestures by Godøy (2006): *impulsive* (short, peak at the</span>
+<span class="sd">    start), *sustained* (continuous energy) or *iterative* (series of pulses).</span>
+<span class="sd">``shape``</span>
+<span class="sd">    a kinematic shape: *reach* (straight, away from the body), *tracing*</span>
+<span class="sd">    (curved path), *oscillation* (back and forth in place), *raise*, *lower*</span>
+<span class="sd">    or *free*.</span>
+<span class="sd">``function_hint``</span>
+<span class="sd">    a **candidate** functional category of Jensenius et al. (2010):</span>
+<span class="sd">    sound-producing, sound-facilitating, sound-accompanying or communicative.</span>
+<span class="sd">    It is only a hint from the kinematics: the function of a gesture depends on</span>
+<span class="sd">    the interface and on the sound, which are not in the motion capture files,</span>
+<span class="sd">    and must be checked against the videos.</span>
+
+<span class="sd">Finally, the gestures of each effector family are clustered</span>
+<span class="sd">(:func:`cluster_gestures`) and the clusters are labeled as *recurring*,</span>
+<span class="sd">*occasional* or *rare* from their frequency; the gestures far from their</span>
+<span class="sd">cluster centroid are flagged as *original*.</span>
+
+<span class="sd">References</span>
+<span class="sd">----------</span>
+<span class="sd">- Cadoz, C. (1988). Instrumental gesture and musical composition. ICMC.</span>
+<span class="sd">- Cadoz, C. &amp; Wanderley, M. M. (2000). Gesture-music. In *Trends in Gestural Control of Music*, IRCAM.</span>
+<span class="sd">- Delalande, F. (1988). La gestique de Gould. In *Glenn Gould pluriel*, Louise Courteau.</span>
+<span class="sd">- Godøy, R. I. (2006). Gestural-sonorous objects: embodied extensions of Schaeffer&#39;s</span>
+<span class="sd">  conceptual apparatus. *Organised Sound*, 11(2).</span>
+<span class="sd">- Jensenius, A. R., Wanderley, M. M., Godøy, R. I. &amp; Leman, M. (2010). Musical gestures:</span>
+<span class="sd">  concepts and methods in research. In *Musical Gestures: Sound, Movement, and Meaning*, Routledge.</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.cluster.vq</span><span class="w"> </span><span class="kn">import</span> <span class="n">kmeans2</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.signal</span><span class="w"> </span><span class="kn">import</span> <span class="n">find_peaks</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.clean</span><span class="w"> </span><span class="kn">import</span> <span class="n">_runs</span>
+
+<span class="n">_trapz</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">np</span><span class="p">,</span> <span class="s1">&#39;trapezoid&#39;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">or</span> <span class="n">np</span><span class="o">.</span><span class="n">trapz</span>
+
+<span class="c1">#: reference bone (removed velocity) and hysteresis thresholds (m/s) of each effector</span>
+<span class="n">EFFECTOR_SETTINGS</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">&#39;LHand&#39;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">reference</span><span class="o">=</span><span class="s1">&#39;Chest&#39;</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="mf">0.30</span><span class="p">,</span> <span class="n">off</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="s1">&#39;hand&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;RHand&#39;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">reference</span><span class="o">=</span><span class="s1">&#39;Chest&#39;</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="mf">0.30</span><span class="p">,</span> <span class="n">off</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="s1">&#39;hand&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;Head&#39;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">reference</span><span class="o">=</span><span class="s1">&#39;Hip&#39;</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="mf">0.20</span><span class="p">,</span> <span class="n">off</span><span class="o">=</span><span class="mf">0.10</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="s1">&#39;head&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;LFoot&#39;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">reference</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="mf">0.35</span><span class="p">,</span> <span class="n">off</span><span class="o">=</span><span class="mf">0.18</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="s1">&#39;foot&#39;</span><span class="p">),</span>
+    <span class="s1">&#39;RFoot&#39;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">reference</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="mf">0.35</span><span class="p">,</span> <span class="n">off</span><span class="o">=</span><span class="mf">0.18</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="s1">&#39;foot&#39;</span><span class="p">),</span>
+<span class="p">}</span>
+
+<span class="c1">#: descriptors used for the clustering</span>
+<span class="n">CLUSTER_FEATURES</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;log_duration&#39;</span><span class="p">,</span> <span class="s1">&#39;log_peak_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;straightness&#39;</span><span class="p">,</span> <span class="s1">&#39;n_peaks&#39;</span><span class="p">,</span> <span class="s1">&#39;peak_position&#39;</span><span class="p">,</span>
+                    <span class="s1">&#39;height&#39;</span><span class="p">,</span> <span class="s1">&#39;extension&#39;</span><span class="p">,</span> <span class="s1">&#39;extension_change&#39;</span><span class="p">,</span> <span class="s1">&#39;vertical_share&#39;</span><span class="p">,</span> <span class="s1">&#39;smoothness&#39;</span><span class="p">]</span>
+
+<span class="n">ACTION_TYPES</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;impulsive&#39;</span><span class="p">,</span> <span class="s1">&#39;sustained&#39;</span><span class="p">,</span> <span class="s1">&#39;iterative&#39;</span><span class="p">]</span>
+<span class="n">FUNCTIONS</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;sound-producing&#39;</span><span class="p">,</span> <span class="s1">&#39;sound-facilitating&#39;</span><span class="p">,</span> <span class="s1">&#39;sound-accompanying&#39;</span><span class="p">,</span> <span class="s1">&#39;communicative&#39;</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="relative_speed">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.relative_speed.html#elise_prompt.gestures.relative_speed">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">relative_speed</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">effector</span><span class="p">,</span> <span class="n">reference</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Speed (m/s) of an effector relative to a reference bone, dims (time, avatar).&quot;&quot;&quot;</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">velocity</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">bone</span><span class="o">=</span><span class="n">effector</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">reference</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">v</span> <span class="o">=</span> <span class="n">v</span> <span class="o">-</span> <span class="n">kin</span><span class="o">.</span><span class="n">velocity</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">bone</span><span class="o">=</span><span class="n">reference</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">((</span><span class="n">v</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="s1">&#39;axis&#39;</span><span class="p">,</span> <span class="n">min_count</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="segment">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.segment.html#elise_prompt.gestures.segment">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">segment</span><span class="p">(</span><span class="n">speed</span><span class="p">,</span> <span class="n">fs</span><span class="p">,</span> <span class="n">on</span><span class="p">,</span> <span class="n">off</span><span class="p">,</span> <span class="n">min_duration</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">merge_gap</span><span class="o">=</span><span class="mf">0.1</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Movement segments of a speed signal with a hysteresis threshold.</span>
+
+<span class="sd">    A segment starts where the speed exceeds ``on`` and extends both ways as long</span>
+<span class="sd">    as it stays above ``off``. Segments separated by less than ``merge_gap``</span>
+<span class="sd">    seconds are merged; those shorter than ``min_duration`` are dropped.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    list of (int, int)</span>
+<span class="sd">        Start and stop (excluded) frame indices.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan_to_num</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">speed</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="n">nan</span><span class="o">=</span><span class="mf">0.</span><span class="p">)</span>
+    <span class="n">starts</span><span class="p">,</span> <span class="n">stops</span> <span class="o">=</span> <span class="n">_runs</span><span class="p">(</span><span class="n">s</span> <span class="o">&gt;</span> <span class="n">off</span><span class="p">)</span>
+    <span class="n">segs</span> <span class="o">=</span> <span class="p">[(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">starts</span><span class="p">,</span> <span class="n">stops</span><span class="p">)</span> <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="n">a</span><span class="p">:</span><span class="n">b</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">on</span><span class="p">)]</span>
+    <span class="n">merged</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">segs</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">merged</span> <span class="ow">and</span> <span class="p">(</span><span class="n">a</span> <span class="o">-</span> <span class="n">merged</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="n">fs</span> <span class="o">&lt;</span> <span class="n">merge_gap</span><span class="p">:</span>
+            <span class="n">merged</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">merged</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">b</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">merged</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>
+    <span class="k">return</span> <span class="p">[(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">merged</span> <span class="k">if</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">/</span> <span class="n">fs</span> <span class="o">&gt;=</span> <span class="n">min_duration</span><span class="p">]</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_dimensionless_jerk</span><span class="p">(</span><span class="n">jerk</span><span class="p">,</span> <span class="n">duration</span><span class="p">,</span> <span class="n">peak_speed</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Log dimensionless jerk (Hogan &amp; Sternad, 2009): higher (closer to 0) is smoother.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">peak_speed</span> <span class="o">&lt;=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">duration</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
+    <span class="k">return</span> <span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">_trapz</span><span class="p">(</span><span class="n">jerk</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span> <span class="o">*</span> <span class="n">duration</span> <span class="o">**</span> <span class="mi">3</span> <span class="o">/</span> <span class="n">peak_speed</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">+</span> <span class="mf">1e-12</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="describe">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.describe.html#elise_prompt.gestures.describe">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">describe</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">avatar</span><span class="p">,</span> <span class="n">effector</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">speed</span><span class="p">,</span> <span class="n">other_speed</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Descriptors of one gesture (frames ``a`` to ``b``) of an effector.&quot;&quot;&quot;</span>
+    <span class="n">fs</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;frame_rate&#39;</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">kin</span><span class="o">.</span><span class="n">time</span><span class="p">))))</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">speed</span><span class="p">[</span><span class="n">a</span><span class="p">:</span><span class="n">b</span><span class="p">]</span>
+    <span class="n">dur</span> <span class="o">=</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">/</span> <span class="n">fs</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">time</span><span class="o">.</span><span class="n">values</span>
+    <span class="n">peak</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nanmax</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+    <span class="n">ipeak</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nanargmax</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+    <span class="n">peaks</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">find_peaks</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nan_to_num</span><span class="p">(</span><span class="n">s</span><span class="p">),</span> <span class="n">prominence</span><span class="o">=</span><span class="mf">0.3</span> <span class="o">*</span> <span class="n">peak</span><span class="p">,</span> <span class="n">distance</span><span class="o">=</span><span class="nb">max</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="mf">0.1</span> <span class="o">*</span> <span class="n">fs</span><span class="p">),</span> <span class="mi">1</span><span class="p">))</span>
+    <span class="n">row</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">,</span> <span class="n">effector</span><span class="o">=</span><span class="n">effector</span><span class="p">,</span> <span class="n">family</span><span class="o">=</span><span class="n">EFFECTOR_SETTINGS</span><span class="p">[</span><span class="n">effector</span><span class="p">][</span><span class="s1">&#39;family&#39;</span><span class="p">],</span>
+               <span class="n">start</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="n">a</span><span class="p">]),</span> <span class="n">end</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="n">b</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]),</span> <span class="n">duration</span><span class="o">=</span><span class="n">dur</span><span class="p">,</span>
+               <span class="n">peak_speed</span><span class="o">=</span><span class="n">peak</span><span class="p">,</span> <span class="n">mean_speed</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nanmean</span><span class="p">(</span><span class="n">s</span><span class="p">)),</span>
+               <span class="n">peak_position</span><span class="o">=</span><span class="n">ipeak</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">n_peaks</span><span class="o">=</span><span class="nb">max</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">peaks</span><span class="p">),</span> <span class="mi">1</span><span class="p">))</span>
+    <span class="k">if</span> <span class="s1">&#39;body&#39;</span> <span class="ow">in</span> <span class="n">kin</span><span class="p">:</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">body</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">,</span> <span class="n">bone</span><span class="o">=</span><span class="n">effector</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="n">a</span><span class="p">:</span><span class="n">b</span><span class="p">]</span>
+        <span class="n">step</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+        <span class="n">path</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nansum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">step</span><span class="p">,</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)))</span>
+        <span class="n">disp</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">row</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">path_length</span><span class="o">=</span><span class="n">path</span><span class="p">,</span>
+                   <span class="n">displacement</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">disp</span><span class="p">)),</span>
+                   <span class="n">straightness</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">disp</span><span class="p">)</span> <span class="o">/</span> <span class="n">path</span><span class="p">)</span> <span class="k">if</span> <span class="n">path</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span>
+                   <span class="n">height</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nanmean</span><span class="p">(</span><span class="n">p</span><span class="p">[:,</span> <span class="mi">2</span><span class="p">])),</span>
+                   <span class="n">extension</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nanmean</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">))),</span>
+                   <span class="n">vertical_share</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nansum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">step</span><span class="p">[:,</span> <span class="mi">2</span><span class="p">]))</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nansum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">step</span><span class="p">)),</span> <span class="mf">1e-9</span><span class="p">)),</span>
+                   <span class="n">front_share</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nansum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">step</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]))</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nansum</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">step</span><span class="p">)),</span> <span class="mf">1e-9</span><span class="p">)),</span>
+                   <span class="n">rise</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">disp</span><span class="p">[</span><span class="mi">2</span><span class="p">]),</span>
+                   <span class="n">extension_change</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">])))</span>
+    <span class="n">j</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">jerk</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">,</span> <span class="n">bone</span><span class="o">=</span><span class="n">effector</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="n">a</span><span class="p">:</span><span class="n">b</span><span class="p">]</span> <span class="o">/</span> <span class="n">fs</span> <span class="o">**</span> <span class="mf">0.5</span>
+    <span class="n">row</span><span class="p">[</span><span class="s1">&#39;smoothness&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">_dimensionless_jerk</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nan_to_num</span><span class="p">(</span><span class="n">j</span><span class="p">),</span> <span class="n">dur</span><span class="p">,</span> <span class="n">peak</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">other_speed</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">o</span> <span class="o">=</span> <span class="n">other_speed</span><span class="p">[</span><span class="n">a</span><span class="p">:</span><span class="n">b</span><span class="p">]</span>
+        <span class="n">ok</span> <span class="o">=</span> <span class="o">~</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">o</span><span class="p">)</span> <span class="o">|</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+        <span class="n">row</span><span class="p">[</span><span class="s1">&#39;bimanual&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">corrcoef</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="n">ok</span><span class="p">],</span> <span class="n">o</span><span class="p">[</span><span class="n">ok</span><span class="p">])[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span> <span class="k">if</span> <span class="n">ok</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">o</span><span class="p">[</span><span class="n">ok</span><span class="p">]</span><span class="o">.</span><span class="n">std</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
+    <span class="k">return</span> <span class="n">row</span></div>
+
+
+
+<div class="viewcode-block" id="action_type">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.action_type.html#elise_prompt.gestures.action_type">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">action_type</span><span class="p">(</span><span class="n">g</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Energy profile after Schaeffer and Godøy: impulsive, sustained or iterative.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;n_peaks&#39;</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;duration&#39;</span><span class="p">]</span> <span class="o">/</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;n_peaks&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mf">1.0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;iterative&#39;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;duration&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mf">0.5</span> <span class="ow">or</span> <span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;peak_position&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mf">0.35</span> <span class="ow">and</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;peak_speed&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mf">2.5</span> <span class="o">*</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;mean_speed&#39;</span><span class="p">]):</span>
+        <span class="k">return</span> <span class="s1">&#39;impulsive&#39;</span>
+    <span class="k">return</span> <span class="s1">&#39;sustained&#39;</span></div>
+
+
+
+<div class="viewcode-block" id="shape">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.shape.html#elise_prompt.gestures.shape">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">shape</span><span class="p">(</span><span class="n">g</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Kinematic shape of a gesture.</span>
+
+<span class="sd">    ``stroke`` (small displacement, &lt; 10 cm), ``oscillation`` (back and forth),</span>
+<span class="sd">    ``raise`` / ``lower`` (straight, mostly vertical), ``reach`` / ``retract``</span>
+<span class="sd">    (straight, away from or toward the chest), ``tracing`` (long curved path) or ``free``.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">st</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;straightness&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">st</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s1">&#39;free&#39;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;n_peaks&#39;</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">st</span> <span class="o">&lt;</span> <span class="mf">0.3</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;oscillation&#39;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;displacement&#39;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.10</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;stroke&#39;</span>
+    <span class="k">if</span> <span class="n">st</span> <span class="o">&gt;</span> <span class="mf">0.7</span> <span class="ow">and</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;vertical_share&#39;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.5</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;raise&#39;</span> <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;rise&#39;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s1">&#39;lower&#39;</span>
+    <span class="k">if</span> <span class="n">st</span> <span class="o">&gt;</span> <span class="mf">0.7</span> <span class="ow">and</span> <span class="nb">abs</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;extension_change&#39;</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span> <span class="o">&gt;</span> <span class="mf">0.08</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;reach&#39;</span> <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;extension_change&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s1">&#39;retract&#39;</span>
+    <span class="k">if</span> <span class="n">st</span> <span class="o">&lt;</span> <span class="mf">0.5</span> <span class="ow">and</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;path_length&#39;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.4</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;tracing&#39;</span>
+    <span class="k">return</span> <span class="s1">&#39;free&#39;</span></div>
+
+
+
+<div class="viewcode-block" id="function_hint">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.function_hint.html#elise_prompt.gestures.function_hint">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">function_hint</span><span class="p">(</span><span class="n">g</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Candidate functional category of Jensenius et al. (2010), from the kinematics only.</span>
+
+<span class="sd">    Hands: above the head level or a wide reach is *communicative*; impulsive,</span>
+<span class="sd">    iterative, stroke and oscillation gestures in the playing space are</span>
+<span class="sd">    *sound-producing* (excitation, Cadoz 1988); slow sustained and tracing</span>
+<span class="sd">    gestures are *sound-accompanying*; the others (reaches, retracts, raises,</span>
+<span class="sd">    preparation) are *sound-facilitating*. Head: *sound-facilitating*. Feet:</span>
+<span class="sd">    iterative is *sound-accompanying* (tapping the beat), otherwise *sound-facilitating*.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">fam</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;family&#39;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">fam</span> <span class="o">==</span> <span class="s1">&#39;foot&#39;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;sound-accompanying&#39;</span> <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;action&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;iterative&#39;</span> <span class="k">else</span> <span class="s1">&#39;sound-facilitating&#39;</span>
+    <span class="k">if</span> <span class="n">fam</span> <span class="o">==</span> <span class="s1">&#39;head&#39;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s1">&#39;sound-facilitating&#39;</span>
+    <span class="n">height</span><span class="p">,</span> <span class="n">ext</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;height&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;extension&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+    <span class="k">if</span> <span class="p">(</span><span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">height</span><span class="p">)</span> <span class="ow">and</span> <span class="n">height</span> <span class="o">&gt;</span> <span class="mf">0.35</span><span class="p">)</span> <span class="ow">or</span> <span class="p">(</span><span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">ext</span><span class="p">)</span> <span class="ow">and</span> <span class="n">ext</span> <span class="o">&gt;</span> <span class="mf">0.75</span> <span class="ow">and</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;shape&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;reach&#39;</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s1">&#39;communicative&#39;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;action&#39;</span><span class="p">]</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">&#39;impulsive&#39;</span><span class="p">,</span> <span class="s1">&#39;iterative&#39;</span><span class="p">)</span> <span class="ow">or</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;shape&#39;</span><span class="p">]</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">&#39;stroke&#39;</span><span class="p">,</span> <span class="s1">&#39;oscillation&#39;</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s1">&#39;sound-producing&#39;</span>
+    <span class="k">if</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;shape&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;tracing&#39;</span> <span class="ow">or</span> <span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;action&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;sustained&#39;</span> <span class="ow">and</span> <span class="n">g</span><span class="p">[</span><span class="s1">&#39;peak_speed&#39;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mf">0.5</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s1">&#39;sound-accompanying&#39;</span>
+    <span class="k">return</span> <span class="s1">&#39;sound-facilitating&#39;</span></div>
+
+
+
+<div class="viewcode-block" id="detect_gestures">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.detect_gestures.html#elise_prompt.gestures.detect_gestures">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">detect_gestures</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">effectors</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">min_duration</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">merge_gap</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">thresholds</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">max_peak_speed</span><span class="o">=</span><span class="mf">6.</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Detect and describe the gestures of all the avatars of a take.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    kin : xarray.Dataset</span>
+<span class="sd">        Output of :func:`elise_prompt.features.kinematics`.</span>
+<span class="sd">    effectors : list of str, optional</span>
+<span class="sd">        Default: the keys of :data:`EFFECTOR_SETTINGS` present in the data.</span>
+<span class="sd">    thresholds : dict, optional</span>
+<span class="sd">        ``{effector: (on, off)}`` in m/s, to override the defaults.</span>
+<span class="sd">    max_peak_speed : float</span>
+<span class="sd">        Gestures faster than this (m/s) are tracking artifacts left by the cleaning and</span>
+<span class="sd">        are removed (the hands of the students stay below 4 m/s in the clean takes);</span>
+<span class="sd">        their number is stored in ``g.attrs[&#39;n_artifacts&#39;]``.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pandas.DataFrame</span>
+<span class="sd">        One row per gesture with its descriptors, ``action``, ``shape`` and ``function_hint``.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">fs</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;frame_rate&#39;</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">kin</span><span class="o">.</span><span class="n">time</span><span class="p">))))</span>
+    <span class="n">effectors</span> <span class="o">=</span> <span class="p">[</span><span class="n">e</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="p">(</span><span class="n">effectors</span> <span class="ow">or</span> <span class="n">EFFECTOR_SETTINGS</span><span class="p">)</span> <span class="k">if</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">bone</span><span class="o">.</span><span class="n">values</span><span class="p">]</span>
+    <span class="n">thresholds</span> <span class="o">=</span> <span class="n">thresholds</span> <span class="ow">or</span> <span class="p">{}</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">effectors</span><span class="p">:</span>
+        <span class="n">cfg</span> <span class="o">=</span> <span class="n">EFFECTOR_SETTINGS</span><span class="p">[</span><span class="n">e</span><span class="p">]</span>
+        <span class="n">ref</span> <span class="o">=</span> <span class="n">cfg</span><span class="p">[</span><span class="s1">&#39;reference&#39;</span><span class="p">]</span> <span class="k">if</span> <span class="n">cfg</span><span class="p">[</span><span class="s1">&#39;reference&#39;</span><span class="p">]</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">bone</span><span class="o">.</span><span class="n">values</span> <span class="k">else</span> <span class="kc">None</span>
+        <span class="n">on</span><span class="p">,</span> <span class="n">off</span> <span class="o">=</span> <span class="n">thresholds</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">e</span><span class="p">,</span> <span class="p">(</span><span class="n">cfg</span><span class="p">[</span><span class="s1">&#39;on&#39;</span><span class="p">],</span> <span class="n">cfg</span><span class="p">[</span><span class="s1">&#39;off&#39;</span><span class="p">]))</span>
+        <span class="n">spd</span> <span class="o">=</span> <span class="n">relative_speed</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">ref</span><span class="p">)</span>
+        <span class="n">other</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="k">if</span> <span class="n">e</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">&#39;LHand&#39;</span><span class="p">,</span> <span class="s1">&#39;RHand&#39;</span><span class="p">):</span>
+            <span class="n">o</span> <span class="o">=</span> <span class="s1">&#39;RHand&#39;</span> <span class="k">if</span> <span class="n">e</span> <span class="o">==</span> <span class="s1">&#39;LHand&#39;</span> <span class="k">else</span> <span class="s1">&#39;LHand&#39;</span>
+            <span class="k">if</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">bone</span><span class="o">.</span><span class="n">values</span><span class="p">:</span>
+                <span class="n">other</span> <span class="o">=</span> <span class="n">relative_speed</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">o</span><span class="p">,</span> <span class="n">ref</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">avatar</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">avatar</span><span class="o">.</span><span class="n">values</span><span class="p">:</span>
+            <span class="n">s</span> <span class="o">=</span> <span class="n">spd</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
+            <span class="k">if</span> <span class="s1">&#39;lost&#39;</span> <span class="ow">in</span> <span class="n">kin</span><span class="p">:</span>
+                <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">kin</span><span class="o">.</span><span class="n">lost</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
+            <span class="n">os_</span> <span class="o">=</span> <span class="n">other</span><span class="o">.</span><span class="n">sel</span><span class="p">(</span><span class="n">avatar</span><span class="o">=</span><span class="n">avatar</span><span class="p">)</span><span class="o">.</span><span class="n">values</span> <span class="k">if</span> <span class="n">other</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+            <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">segment</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">fs</span><span class="p">,</span> <span class="n">on</span><span class="p">,</span> <span class="n">off</span><span class="p">,</span> <span class="n">min_duration</span><span class="p">,</span> <span class="n">merge_gap</span><span class="p">):</span>
+                <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">describe</span><span class="p">(</span><span class="n">kin</span><span class="p">,</span> <span class="n">avatar</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">s</span><span class="p">,</span> <span class="n">os_</span><span class="p">))</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">g</span>
+    <span class="n">artifacts</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">peak_speed</span> <span class="o">&gt;</span> <span class="n">max_peak_speed</span> <span class="k">if</span> <span class="n">max_peak_speed</span> <span class="k">else</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">g</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="o">~</span><span class="n">artifacts</span><span class="p">]</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;action&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">action_type</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">g</span><span class="o">.</span><span class="n">to_dict</span><span class="p">(</span><span class="s1">&#39;records&#39;</span><span class="p">)]</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;shape&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">shape</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">g</span><span class="o">.</span><span class="n">to_dict</span><span class="p">(</span><span class="s1">&#39;records&#39;</span><span class="p">)]</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;function_hint&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">function_hint</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">g</span><span class="o">.</span><span class="n">to_dict</span><span class="p">(</span><span class="s1">&#39;records&#39;</span><span class="p">)]</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">,</span> <span class="s1">&#39;date&#39;</span><span class="p">,</span> <span class="s1">&#39;time&#39;</span><span class="p">):</span>
+        <span class="k">if</span> <span class="sa">f</span><span class="s1">&#39;take_</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s1">&#39;</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">attrs</span><span class="p">:</span>
+            <span class="n">g</span><span class="p">[</span><span class="s1">&#39;take&#39;</span> <span class="k">if</span> <span class="n">key</span> <span class="o">==</span> <span class="s1">&#39;name&#39;</span> <span class="k">else</span> <span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="n">kin</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="sa">f</span><span class="s1">&#39;take_</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="s1">&#39;interface&#39;</span> <span class="ow">in</span> <span class="n">kin</span><span class="o">.</span><span class="n">coords</span><span class="p">:</span>
+        <span class="n">g</span><span class="p">[</span><span class="s1">&#39;interface&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">avatar</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">kin</span><span class="o">.</span><span class="n">avatar</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">kin</span><span class="o">.</span><span class="n">interface</span><span class="o">.</span><span class="n">values</span><span class="p">)))</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">sort_values</span><span class="p">([</span><span class="s1">&#39;start&#39;</span><span class="p">,</span> <span class="s1">&#39;avatar&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">g</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">&#39;n_artifacts&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">artifacts</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">g</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_features</span><span class="p">(</span><span class="n">g</span><span class="p">):</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+        <span class="s1">&#39;log_duration&#39;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">duration</span><span class="p">),</span>
+        <span class="s1">&#39;log_peak_speed&#39;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">peak_speed</span><span class="p">),</span>
+        <span class="s1">&#39;straightness&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;straightness&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+        <span class="s1">&#39;n_peaks&#39;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">n_peaks</span><span class="p">),</span>
+        <span class="s1">&#39;peak_position&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">peak_position</span><span class="p">,</span>
+        <span class="s1">&#39;height&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;height&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+        <span class="s1">&#39;extension&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;extension&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+        <span class="s1">&#39;vertical_share&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;vertical_share&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+        <span class="s1">&#39;extension_change&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;extension_change&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+        <span class="s1">&#39;smoothness&#39;</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">smoothness</span><span class="p">,</span>
+    <span class="p">},</span> <span class="n">index</span><span class="o">=</span><span class="n">g</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="n">x</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">any</span><span class="p">()]</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">median</span><span class="p">())</span>
+    <span class="n">sd</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">std</span><span class="p">()</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">/</span> <span class="n">sd</span>
+
+
+<div class="viewcode-block" id="cluster_gestures">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.cluster_gestures.html#elise_prompt.gestures.cluster_gestures">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cluster_gestures</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">n_clusters</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">rare_share</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">recurring_share</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">outlier_quantile</span><span class="o">=</span><span class="mf">0.97</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Cluster the gestures of each effector family and label their frequency.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    g : pandas.DataFrame</span>
+<span class="sd">        Gestures of one or several takes (:func:`detect_gestures`).</span>
+<span class="sd">    n_clusters : int</span>
+<span class="sd">        Number of clusters per family (reduced for small families).</span>
+<span class="sd">    rare_share, recurring_share : float</span>
+<span class="sd">        Share of the family below which a cluster is *rare*, above which it is *recurring*.</span>
+<span class="sd">    outlier_quantile : float</span>
+<span class="sd">        Gestures farther from their centroid than this quantile are flagged ``original``.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pandas.DataFrame</span>
+<span class="sd">        Copy of ``g`` with ``cluster`` (``hand-3``...), ``cluster_share``,</span>
+<span class="sd">        ``frequency`` (recurring, occasional, rare) and ``original`` (bool).</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">g</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;cluster&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;&#39;</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;cluster_share&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;frequency&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;&#39;</span>
+    <span class="n">g</span><span class="p">[</span><span class="s1">&#39;original&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">fam</span><span class="p">,</span> <span class="n">sub</span> <span class="ow">in</span> <span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;family&#39;</span><span class="p">):</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="n">_features</span><span class="p">(</span><span class="n">sub</span><span class="p">)</span>
+        <span class="n">k</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">n_clusters</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">sub</span><span class="p">)</span> <span class="o">//</span> <span class="mi">10</span><span class="p">)))</span>
+        <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+            <span class="n">labels</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sub</span><span class="p">),</span> <span class="nb">int</span><span class="p">)</span>
+            <span class="n">centroids</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()[</span><span class="kc">None</span><span class="p">,</span> <span class="p">:]</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">centroids</span><span class="p">,</span> <span class="n">labels</span> <span class="o">=</span> <span class="n">kmeans2</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(),</span> <span class="n">k</span><span class="p">,</span> <span class="n">minit</span><span class="o">=</span><span class="s1">&#39;++&#39;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="p">)</span>
+        <span class="n">dist</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span> <span class="o">-</span> <span class="n">centroids</span><span class="p">[</span><span class="n">labels</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">share</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span><span class="o">.</span><span class="n">value_counts</span><span class="p">(</span><span class="n">normalize</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+        <span class="n">g</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">sub</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="s1">&#39;cluster&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">fam</span><span class="si">}</span><span class="s1">-</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1">&#39;</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">]</span>
+        <span class="n">g</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">sub</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="s1">&#39;cluster_share&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">share</span>
+        <span class="n">g</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">sub</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="s1">&#39;frequency&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">share</span> <span class="o">&lt;</span> <span class="n">rare_share</span><span class="p">,</span> <span class="s1">&#39;rare&#39;</span><span class="p">,</span>
+                                                 <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">share</span> <span class="o">&gt;=</span> <span class="n">recurring_share</span><span class="p">,</span> <span class="s1">&#39;recurring&#39;</span><span class="p">,</span> <span class="s1">&#39;occasional&#39;</span><span class="p">))</span>
+        <span class="n">g</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">sub</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="s1">&#39;original&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dist</span> <span class="o">&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="n">dist</span><span class="p">,</span> <span class="n">outlier_quantile</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">g</span></div>
+
+
+
+<div class="viewcode-block" id="catalog">
+<a class="viewcode-back" href="../../elise_prompt%20API/elise_prompt.gestures.catalog.html#elise_prompt.gestures.catalog">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">catalog</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">by</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;family&#39;</span><span class="p">,</span> <span class="s1">&#39;action&#39;</span><span class="p">,</span> <span class="s1">&#39;shape&#39;</span><span class="p">)):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Table of the gesture categories with their counts, share and rate.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    g : pandas.DataFrame</span>
+<span class="sd">        Gestures (:func:`detect_gestures` or :func:`cluster_gestures`).</span>
+<span class="sd">    by : sequence of str</span>
+<span class="sd">        Columns defining a category, e.g. ``(&#39;interface&#39;, &#39;function_hint&#39;)``.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pandas.DataFrame</span>
+<span class="sd">        ``n``, ``share_%``, ``n_avatars`` (number of students using it),</span>
+<span class="sd">        ``mean_duration_s`` and ``mean_peak_speed_m/s``, sorted by count.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">by</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">by</span><span class="p">)</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">by</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;start&#39;</span><span class="p">,</span> <span class="s1">&#39;size&#39;</span><span class="p">),</span> <span class="n">n_avatars</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="s1">&#39;nunique&#39;</span><span class="p">),</span>
+                            <span class="n">mean_duration_s</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;duration&#39;</span><span class="p">,</span> <span class="s1">&#39;mean&#39;</span><span class="p">),</span>
+                            <span class="o">**</span><span class="p">{</span><span class="s1">&#39;mean_peak_speed_m/s&#39;</span><span class="p">:</span> <span class="p">(</span><span class="s1">&#39;peak_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;mean&#39;</span><span class="p">)})</span>
+    <span class="n">out</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;share_%&#39;</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">out</span><span class="o">.</span><span class="n">n</span> <span class="o">/</span> <span class="n">out</span><span class="o">.</span><span class="n">n</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">out</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">&#39;n&#39;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tristan Harmel
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Tristan Harmel.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    <p class="last-updated">
+  Last updated on 2026-12-07.
+  <br/>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
