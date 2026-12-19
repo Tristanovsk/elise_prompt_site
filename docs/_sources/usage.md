@@ -13,6 +13,9 @@ The metadata table has one row per take and avatar. Fill in the columns `student
 avatar name), `interface` (musical interface played) and `instructions` (instructions of the take); the table is then
 used by all the steps below. Running `metadata_template` again only appends the rows of new takes.
 
+When the session log (spreadsheet of the session) is available, `elise-prompt log` fills the table from it instead
+(interface, instructions, scene, group status, videos and room recording): see [the data page](data.md).
+
 ## 2. Process a take
 
 ```python

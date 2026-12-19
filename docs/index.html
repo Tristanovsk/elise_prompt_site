@@ -31,7 +31,7 @@
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
@@ -39,18 +39,20 @@
   <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script src="_static/documentation_options.js?v=a2693998"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
     <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Installation" href="installation.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-    <meta name="docbuild:last-update" content="2026-12-07"/>
+    <meta name="docbuild:last-update" content="2026-12-19"/>
   </head>
   
   
@@ -179,13 +181,15 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="api.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="api.html">API</a><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.html">paths</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.MEDIA_DIR.html">MEDIA_DIR</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.paths.session_log.html">session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.BODY.html">BODY</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.PARENT.html">PARENT</a></li>
@@ -194,26 +198,42 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.skeleton.side.html">side</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.html">io</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.anonymize.html">anonymize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.export_avatars.html">export_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.list_avatars.html">list_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.read_header.html">read_header</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.read_take.html">read_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.io.to_frame.html">to_frame</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.html">session</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.LOG_CORRECTIONS.html">LOG_CORRECTIONS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.INTERFACES.html">INTERFACES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.LOG_COLUMNS.html">LOG_COLUMNS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.apply_corrections.html">apply_corrections</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.capture_start.html">capture_start</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.check_log.html">check_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.list_takes.html">list_takes</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.metadata_from_log.html">metadata_from_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.metadata_template.html">metadata_template</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.session.read_session_log.html">read_session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.html">media</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.find_recording.html">find_recording</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.loudness.html">loudness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.media_index.html">media_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.take_audio.html">take_audio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.media.wav_info.html">wav_info</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.html">clean</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.clean.html">clean</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
@@ -223,14 +243,14 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.smooth.html">smooth</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.trim.html">trim</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.clean.window_length.html">window_length</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.process_take.html">process_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.pipeline.Take.html">Take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.html">features</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.html">features</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.angular_speed.html">angular_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.derivative.html">derivative</a></li>
@@ -242,9 +262,9 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.quantity_of_motion.html">quantity_of_motion</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.summary.html">summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.features.synchrony.html">synchrony</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.html">gestures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.action_type.html">action_type</a></li>
@@ -256,9 +276,9 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.segment.html">segment</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.gestures.shape.html">shape</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
@@ -271,23 +291,23 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.html">sonify</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.pluck.html">pluck</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.quantize.html">quantize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.html">site</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.build_site.html">build_site</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.site.student_codes.html">student_codes</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.html">figures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.categories.html">categories</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.chronophotography.html">chronophotography</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
@@ -298,13 +318,13 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.spectrogram.html">spectrogram</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.synchrony.html">synchrony</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.figures.timeline.html">timeline</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt%20API/elise_prompt.cli.html">cli</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt%20API/elise_prompt.cli.main.html">main</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
 </ul>
 
@@ -544,6 +564,8 @@ document.write(`
 students, usually four, improvising together on musical interfaces while their whole body is tracked. Each session is
 a Motive CSV export of 2 to 4 minutes holding one skeleton (avatar) per student: 51 bones with position and orientation
 (quaternion), plus the labeled and unlabeled markers.</p>
+<p><strong>Website</strong> (dashboards of the sessions, gesture catalog and documentation, anonymized):
+<a class="reference external" href="https://tristanovsk.github.io/elise_prompt_site/">https://tristanovsk.github.io/elise_prompt_site/</a></p>
 <p>The package covers the chain from the raw exports to the analysis:</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -555,25 +577,37 @@ a Motive CSV export of 2 to 4 minutes holding one skeleton (avatar) per student:
 <tbody>
 <tr class="row-even"><td><p>reading</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">io</span></code>, <code class="docutils literal notranslate"><span class="pre">session</span></code></p></td>
-<td><p>Motive CSV header and columns, one <code class="docutils literal notranslate"><span class="pre">xarray.Dataset</span></code> per take, finger bones dropped; one file per student with its metadata (first name, session, instructions, interface)</p></td>
+<td><p>Motive CSV header and columns, one <code class="docutils literal notranslate"><span class="pre">xarray.Dataset</span></code> per take, finger bones dropped; one file per student with its metadata (first name, session, instructions, interface); session log (scenes, interfaces, media)</p></td>
 </tr>
-<tr class="row-odd"><td><p>cleaning</p></td>
+<tr class="row-odd"><td><p>media</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">media</span></code></p></td>
+<td><p>videos and room recordings of the sessions, part of a recording that matches a take</p></td>
+</tr>
+<tr class="row-even"><td><p>cleaning</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">clean</span></code></p></td>
 <td><p>tracking losses, glitches and frozen poses removed, short gaps interpolated, Savitzky-Golay smoothing, quality report</p></td>
 </tr>
-<tr class="row-even"><td><p>descriptors</p></td>
+<tr class="row-odd"><td><p>descriptors</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">features</span></code></p></td>
 <td><p>speed, acceleration, jerk, angular speed, quantity of motion, body-centered coordinates, tempo, interpersonal distance and synchrony</p></td>
 </tr>
-<tr class="row-odd"><td><p>gestures</p></td>
+<tr class="row-even"><td><p>gestures</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">gestures</span></code></p></td>
 <td><p>segmentation of the gestures of the hands, head and feet; categories from musicology (Schaeffer/Godøy action types, Jensenius et al. functions, Cadoz); clustering into recurring, occasional and rare gestures; original gestures</p></td>
 </tr>
-<tr class="row-even"><td><p>dashboards</p></td>
+<tr class="row-odd"><td><p>dashboards</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">dashboard</span></code></p></td>
 <td><p>interactive HTML page per take (quality, motion, floor map, gesture timeline and categories, synchrony, 3-D skeletons) and gesture catalog of several takes</p></td>
 </tr>
-<tr class="row-odd"><td><p>sound</p></td>
+<tr class="row-even"><td><p>figures</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">figures</span></code></p></td>
+<td><p>static figures: quantity of motion, floor map, gesture timeline, chronophotography of a gesture, hand paths, descriptor maps, synchrony, spectrogram</p></td>
+</tr>
+<tr class="row-odd"><td><p>website</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">site</span></code></p></td>
+<td><p>static website of all the takes with stable anonymous codes (<code class="docutils literal notranslate"><span class="pre">elise-prompt</span> <span class="pre">site</span></code>)</p></td>
+</tr>
+<tr class="row-even"><td><p>sound</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">sonify</span></code></p></td>
 <td><p>stereo WAV with one FM voice per student (hand height to pitch, motion to loudness, place in the room to panning) and MIDI export of the gestures</p></td>
 </tr>
@@ -584,17 +618,18 @@ a Motive CSV export of 2 to 4 minutes holding one skeleton (avatar) per student:
 <h3>Quick example<a class="headerlink" href="#quick-example" title="Link to this heading">#</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">elise_prompt</span><span class="w"> </span><span class="kn">import</span> <span class="n">process_take</span>
 
-<span class="n">take</span> <span class="o">=</span> <span class="n">process_take</span><span class="p">(</span><span class="s1">&#39;PROMPT/Take 2026-01-22 12_11_Groupe1_Impro1.csv&#39;</span><span class="p">,</span> <span class="n">anonymize</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">take</span> <span class="o">=</span> <span class="n">process_take</span><span class="p">(</span><span class="s1">'PROMPT/Take 2026-01-22 12_11_Groupe1_Impro1.csv'</span><span class="p">,</span> <span class="n">anonymize</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">take</span><span class="o">.</span><span class="n">quality</span>                    <span class="c1"># data quality per avatar</span>
 <span class="n">take</span><span class="o">.</span><span class="n">summary</span><span class="p">()</span>                  <span class="c1"># quantity of motion, laterality, tempo... per avatar</span>
 <span class="n">take</span><span class="o">.</span><span class="n">gestures</span>                   <span class="c1"># one row per gesture with its descriptors and categories</span>
-<span class="n">take</span><span class="o">.</span><span class="n">dashboard</span><span class="p">(</span><span class="s1">&#39;output/Groupe1_Impro1.html&#39;</span><span class="p">)</span>
-<span class="n">take</span><span class="o">.</span><span class="n">sonify</span><span class="p">(</span><span class="s1">&#39;output/Groupe1_Impro1.wav&#39;</span><span class="p">,</span> <span class="n">speed</span><span class="o">=</span><span class="mf">1.5</span><span class="p">)</span>
+<span class="n">take</span><span class="o">.</span><span class="n">dashboard</span><span class="p">(</span><span class="s1">'output/Groupe1_Impro1.html'</span><span class="p">)</span>
+<span class="n">take</span><span class="o">.</span><span class="n">sonify</span><span class="p">(</span><span class="s1">'output/Groupe1_Impro1.wav'</span><span class="p">,</span> <span class="n">speed</span><span class="o">=</span><span class="mf">1.5</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>or from the command line:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>elise-prompt<span class="w"> </span>takes<span class="w">                               </span><span class="c1"># list the sessions of the data directory</span>
 elise-prompt<span class="w"> </span>template<span class="w">                            </span><span class="c1"># metadata table to fill in (students, interfaces, instructions)</span>
+elise-prompt<span class="w"> </span>log<span class="w">                                 </span><span class="c1"># or fill it from the session log (spreadsheet of the session)</span>
 elise-prompt<span class="w"> </span>split<span class="w"> </span>PROMPT/*.csv<span class="w"> </span>--format<span class="w"> </span>csv<span class="w">     </span><span class="c1"># one file per student</span>
 elise-prompt<span class="w"> </span>dashboard<span class="w"> </span>PROMPT/*.csv<span class="w">              </span><span class="c1"># one HTML dashboard per take</span>
 elise-prompt<span class="w"> </span>catalog<span class="w"> </span>PROMPT/*.csv<span class="w">                </span><span class="c1"># gesture catalog of all the takes</span>
@@ -606,11 +641,11 @@ elise-prompt<span class="w"> </span>sonify<span class="w"> </span>PROMPT/Take*Im
 <h3>Data and privacy<a class="headerlink" href="#data-and-privacy" title="Link to this heading">#</a></h3>
 <p>The Motive exports hold the first names of the students (avatar names). They are <strong>not</strong> part of this repository:
 the data directory is given by the <code class="docutils literal notranslate"><span class="pre">ELISE_PROMPT_DATA</span></code> environment variable (by default <code class="docutils literal notranslate"><span class="pre">../PROMPT</span></code> next to the
-repository). Use <code class="docutils literal notranslate"><span class="pre">anonymize=True</span></code> (or <code class="docutils literal notranslate"><span class="pre">--anonymize</span></code>) for any figure, dashboard or sound to be shared.</p>
+repository), and the videos, room recordings and session log by <code class="docutils literal notranslate"><span class="pre">ELISE_PROMPT_MEDIA</span></code> (by default <code class="docutils literal notranslate"><span class="pre">../data</span></code>). Use <code class="docutils literal notranslate"><span class="pre">anonymize=True</span></code> (or <code class="docutils literal notranslate"><span class="pre">--anonymize</span></code>) for any figure, dashboard or sound to be shared.</p>
 </section>
 <section id="tests">
 <h3>Tests<a class="headerlink" href="#tests" title="Link to this heading">#</a></h3>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span><span class="s2">&quot;.[test]&quot;</span>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span><span class="s2">".[test]"</span>
 pytest
 </pre></div>
 </div>
@@ -645,6 +680,8 @@ pytest
 <li class="toctree-l2"><a class="reference internal" href="data.html#file-layout">File layout</a></li>
 <li class="toctree-l2"><a class="reference internal" href="data.html#bones">Bones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="data.html#sessions-of-january-22-2026">Sessions of January 22, 2026</a></li>
+<li class="toctree-l2"><a class="reference internal" href="data.html#session-log">Session log</a></li>
+<li class="toctree-l2"><a class="reference internal" href="data.html#videos-and-room-recordings">Videos and room recordings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="data.html#per-student-files-and-metadata">Per-student files and metadata</a></li>
 </ul>
 </li>
@@ -778,7 +815,7 @@ By Tristan Harmel
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on 2026-12-07.
+  Last updated on 2026-12-19.
   <br/>
 </p>
   </div>

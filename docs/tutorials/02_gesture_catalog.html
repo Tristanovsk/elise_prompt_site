@@ -31,7 +31,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
@@ -39,7 +39,7 @@
   <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script src="../_static/documentation_options.js?v=a2693998"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
@@ -51,7 +51,7 @@
     <link rel="prev" title="Overview of a take" href="01_take_overview.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-    <meta name="docbuild:last-update" content="2026-12-07"/>
+    <meta name="docbuild:last-update" content="2026-12-19"/>
   </head>
   
   
@@ -178,13 +178,15 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../api.html">API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api.html">API</a><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.html">paths</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.MEDIA_DIR.html">MEDIA_DIR</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.paths.session_log.html">session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.html">skeleton</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.BODY.html">BODY</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.PARENT.html">PARENT</a></li>
@@ -193,26 +195,42 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.skeleton.side.html">side</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.html">io</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.anonymize.html">anonymize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.export_avatars.html">export_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.list_avatars.html">list_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.read_header.html">read_header</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.read_take.html">read_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.io.to_frame.html">to_frame</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.html">session</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.LOG_CORRECTIONS.html">LOG_CORRECTIONS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.INTERFACES.html">INTERFACES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.LOG_COLUMNS.html">LOG_COLUMNS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.apply_corrections.html">apply_corrections</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.capture_start.html">capture_start</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.check_log.html">check_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.list_takes.html">list_takes</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.metadata_from_log.html">metadata_from_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.metadata_template.html">metadata_template</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.session.read_session_log.html">read_session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.html">media</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.find_recording.html">find_recording</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.loudness.html">loudness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.media_index.html">media_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.take_audio.html">take_audio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.media.wav_info.html">wav_info</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.html">clean</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.clean.html">clean</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
@@ -222,14 +240,14 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.smooth.html">smooth</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.trim.html">trim</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.clean.window_length.html">window_length</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.pipeline.html">pipeline</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.pipeline.process_take.html">process_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.pipeline.Take.html">Take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.html">features</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.html">features</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.angular_speed.html">angular_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.derivative.html">derivative</a></li>
@@ -241,9 +259,9 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.quantity_of_motion.html">quantity_of_motion</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.summary.html">summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.features.synchrony.html">synchrony</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.html">gestures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.action_type.html">action_type</a></li>
@@ -255,9 +273,9 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.segment.html">segment</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.gestures.shape.html">shape</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.html">dashboard</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
@@ -270,23 +288,23 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.html">sonify</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.pluck.html">pluck</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.quantize.html">quantize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.site.html">site</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.site.build_site.html">build_site</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.site.student_codes.html">student_codes</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.html">figures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.categories.html">categories</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.chronophotography.html">chronophotography</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
@@ -297,13 +315,13 @@
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.spectrogram.html">spectrogram</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.synchrony.html">synchrony</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.figures.timeline.html">timeline</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.cli.html">cli</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../elise_prompt%20API/elise_prompt.cli.main.html">main</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
 </ul>
 
@@ -548,7 +566,7 @@ the data directory set by <code class="docutils literal notranslate"><span class
 <span class="kn">from</span><span class="w"> </span><span class="nn">elise_prompt.gestures</span><span class="w"> </span><span class="kn">import</span> <span class="n">catalog</span><span class="p">,</span> <span class="n">cluster_gestures</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">elise_prompt.site</span><span class="w"> </span><span class="kn">import</span> <span class="n">student_codes</span>
 
-<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s1">&#39;display.precision&#39;</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s1">'display.precision'</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 <span class="n">takes</span> <span class="o">=</span> <span class="n">list_takes</span><span class="p">()</span>
 <span class="n">codes</span> <span class="o">=</span> <span class="n">student_codes</span><span class="p">(</span><span class="n">takes</span><span class="p">)</span>
 
@@ -556,8 +574,8 @@ the data directory set by <code class="docutils literal notranslate"><span class
 <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">takes</span><span class="o">.</span><span class="n">itertuples</span><span class="p">():</span>
     <span class="n">take</span> <span class="o">=</span> <span class="n">process_take</span><span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">path</span><span class="p">,</span> <span class="n">anonymize</span><span class="o">=</span><span class="n">codes</span><span class="p">,</span> <span class="n">frame_step</span><span class="o">=</span><span class="mi">4</span> <span class="k">if</span> <span class="n">t</span><span class="o">.</span><span class="n">frame_rate</span> <span class="o">&gt;</span> <span class="mi">60</span> <span class="k">else</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">gestures</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">take</span><span class="o">.</span><span class="n">gestures</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">group</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">take</span><span class="o">.</span><span class="n">gestures</span><span class="p">)</span><span class="si">}</span><span class="s1"> gestures, </span><span class="si">{</span><span class="n">take</span><span class="o">.</span><span class="n">gestures</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">&quot;n_artifacts&quot;</span><span class="p">]</span><span class="si">}</span><span class="s1"> artifacts removed&#39;</span><span class="p">)</span>
-    <span class="n">quality</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">take</span><span class="o">.</span><span class="n">quality</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">take</span><span class="o">=</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">group</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">group</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">take</span><span class="o">.</span><span class="n">gestures</span><span class="p">)</span><span class="si">}</span><span class="s1"> gestures, </span><span class="si">{</span><span class="n">take</span><span class="o">.</span><span class="n">gestures</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">"n_artifacts"</span><span class="p">]</span><span class="si">}</span><span class="s1"> artifacts removed'</span><span class="p">)</span>
+    <span class="n">quality</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">take</span><span class="o">.</span><span class="n">quality</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">take</span><span class="o">=</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">group</span><span class="si">}</span><span class="s1"> </span><span class="si">{</span><span class="n">t</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s1">'</span><span class="p">))</span>
 <span class="n">g</span> <span class="o">=</span> <span class="n">cluster_gestures</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">(</span><span class="n">gestures</span><span class="p">,</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
 <span class="n">quality</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">(</span><span class="n">quality</span><span class="p">)</span>
 <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
@@ -584,7 +602,7 @@ Groupe3 impro2: 374 gestures, 2 artifacts removed
 glitches and identity swaps removed).</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">q</span> <span class="o">=</span> <span class="n">quality</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">pivot_table</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s1">&#39;take&#39;</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="s1">&#39;lost_after_cleaning_%&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">q</span> <span class="o">=</span> <span class="n">quality</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">pivot_table</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s1">'take'</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="s1">'avatar'</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="s1">'lost_after_cleaning_%'</span><span class="p">)</span>
 <span class="n">q</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -738,10 +756,10 @@ glitches and identity swaps removed).</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mf">3.8</span><span class="p">))</span>
-<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">by</span><span class="o">=</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">&#39;action&#39;</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">by</span><span class="o">=</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">&#39;function_hint&#39;</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;action type (Schaeffer, Godøy)&#39;</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;candidate function (Jensenius et al.)&#39;</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
+<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">by</span><span class="o">=</span><span class="s1">'group'</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">'action'</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">by</span><span class="o">=</span><span class="s1">'group'</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">'function_hint'</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'action type (Schaeffer, Godøy)'</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'candidate function (Jensenius et al.)'</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span>
 <span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -752,10 +770,10 @@ glitches and identity swaps removed).</p>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">rate</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">,</span> <span class="s1">&#39;avatar&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">&#39;gestures&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
-<span class="n">durations</span> <span class="o">=</span> <span class="n">takes</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">session</span><span class="o">=</span><span class="n">takes</span><span class="o">.</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">([</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">duration_s</span>
-<span class="n">rate</span><span class="p">[</span><span class="s1">&#39;per_min&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">rate</span><span class="o">.</span><span class="n">gestures</span> <span class="o">/</span> <span class="n">rate</span><span class="o">.</span><span class="n">set_index</span><span class="p">([</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">durations</span><span class="p">)</span> <span class="o">*</span> <span class="mi">60</span>
-<span class="n">rate</span><span class="o">.</span><span class="n">pivot_table</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;group&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="s1">&#39;per_min&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">rate</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">,</span> <span class="s1">'avatar'</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'gestures'</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+<span class="n">durations</span> <span class="o">=</span> <span class="n">takes</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">session</span><span class="o">=</span><span class="n">takes</span><span class="o">.</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">([</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">])</span><span class="o">.</span><span class="n">duration_s</span>
+<span class="n">rate</span><span class="p">[</span><span class="s1">'per_min'</span><span class="p">]</span> <span class="o">=</span> <span class="n">rate</span><span class="o">.</span><span class="n">gestures</span> <span class="o">/</span> <span class="n">rate</span><span class="o">.</span><span class="n">set_index</span><span class="p">([</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">])</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">durations</span><span class="p">)</span> <span class="o">*</span> <span class="mi">60</span>
+<span class="n">rate</span><span class="o">.</span><span class="n">pivot_table</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="s1">'avatar'</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="s1">'per_min'</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -914,9 +932,9 @@ glitches and identity swaps removed).</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mf">4.8</span><span class="p">))</span>
 <span class="n">figures</span><span class="o">.</span><span class="n">descriptor_map</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-<span class="n">figures</span><span class="o">.</span><span class="n">descriptor_map</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">g</span><span class="o">.</span><span class="n">family</span> <span class="o">==</span> <span class="s1">&#39;hand&#39;</span><span class="p">],</span> <span class="n">x</span><span class="o">=</span><span class="s1">&#39;straightness&#39;</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s1">&#39;height&#39;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;function_hint&#39;</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;hands&#39;</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
-<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">&#39;height relative to the chest (m)&#39;</span><span class="p">);</span>
+<span class="n">figures</span><span class="o">.</span><span class="n">descriptor_map</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="n">g</span><span class="o">.</span><span class="n">family</span> <span class="o">==</span> <span class="s1">'hand'</span><span class="p">],</span> <span class="n">x</span><span class="o">=</span><span class="s1">'straightness'</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s1">'height'</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'function_hint'</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'hands'</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">'height relative to the chest (m)'</span><span class="p">);</span>
 </pre></div>
 </div>
 </div>
@@ -930,11 +948,11 @@ glitches and identity swaps removed).</p>
 <p>k-means clusters of each effector family; the frequency of a cluster is its share of the family.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">clusters</span> <span class="o">=</span> <span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;cluster&#39;</span><span class="p">)</span>
-            <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;start&#39;</span><span class="p">,</span> <span class="s1">&#39;size&#39;</span><span class="p">),</span> <span class="n">frequency</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;frequency&#39;</span><span class="p">,</span> <span class="s1">&#39;first&#39;</span><span class="p">),</span> <span class="n">students</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="s1">&#39;nunique&#39;</span><span class="p">),</span>
-                 <span class="n">action</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;action&#39;</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="n">s</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">iat</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;shape&#39;</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="n">s</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">iat</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
-                 <span class="n">duration_s</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;duration&#39;</span><span class="p">,</span> <span class="s1">&#39;median&#39;</span><span class="p">),</span> <span class="n">peak_speed</span><span class="o">=</span><span class="p">(</span><span class="s1">&#39;peak_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;median&#39;</span><span class="p">))</span>
-            <span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">&#39;n&#39;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">clusters</span> <span class="o">=</span> <span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'cluster'</span><span class="p">)</span>
+            <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="p">(</span><span class="s1">'start'</span><span class="p">,</span> <span class="s1">'size'</span><span class="p">),</span> <span class="n">frequency</span><span class="o">=</span><span class="p">(</span><span class="s1">'frequency'</span><span class="p">,</span> <span class="s1">'first'</span><span class="p">),</span> <span class="n">students</span><span class="o">=</span><span class="p">(</span><span class="s1">'avatar'</span><span class="p">,</span> <span class="s1">'nunique'</span><span class="p">),</span>
+                 <span class="n">action</span><span class="o">=</span><span class="p">(</span><span class="s1">'action'</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="n">s</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">iat</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="s1">'shape'</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="n">s</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">iat</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
+                 <span class="n">duration_s</span><span class="o">=</span><span class="p">(</span><span class="s1">'duration'</span><span class="p">,</span> <span class="s1">'median'</span><span class="p">),</span> <span class="n">peak_speed</span><span class="o">=</span><span class="p">(</span><span class="s1">'peak_speed'</span><span class="p">,</span> <span class="s1">'median'</span><span class="p">))</span>
+            <span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">'n'</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
 <span class="n">clusters</span>
 </pre></div>
 </div>
@@ -1225,9 +1243,9 @@ glitches and identity swaps removed).</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mf">3.5</span><span class="p">))</span>
-<span class="n">order</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;recurring&#39;</span><span class="p">,</span> <span class="s1">&#39;occasional&#39;</span><span class="p">,</span> <span class="s1">&#39;rare&#39;</span><span class="p">]</span>
-<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">f</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">Categorical</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">frequency</span><span class="p">,</span> <span class="n">order</span><span class="p">)),</span> <span class="n">by</span><span class="o">=</span><span class="s1">&#39;family&#39;</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">&#39;frequency&#39;</span><span class="p">,</span>
-                   <span class="n">colors</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;#257de0&#39;</span><span class="p">,</span> <span class="s1">&#39;#6aa6ea&#39;</span><span class="p">,</span> <span class="s1">&#39;#f47230&#39;</span><span class="p">])),</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">);</span>
+<span class="n">order</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'recurring'</span><span class="p">,</span> <span class="s1">'occasional'</span><span class="p">,</span> <span class="s1">'rare'</span><span class="p">]</span>
+<span class="n">figures</span><span class="o">.</span><span class="n">categories</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">f</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">Categorical</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">frequency</span><span class="p">,</span> <span class="n">order</span><span class="p">)),</span> <span class="n">by</span><span class="o">=</span><span class="s1">'family'</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="s1">'frequency'</span><span class="p">,</span>
+                   <span class="n">colors</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="p">[</span><span class="s1">'#257de0'</span><span class="p">,</span> <span class="s1">'#6aa6ea'</span><span class="p">,</span> <span class="s1">'#f47230'</span><span class="p">])),</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">);</span>
 </pre></div>
 </div>
 </div>
@@ -1241,8 +1259,8 @@ glitches and identity swaps removed).</p>
 <p>The gestures farthest from their cluster: the first ones to look at in the videos.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">g</span><span class="p">[</span><span class="n">g</span><span class="o">.</span><span class="n">original</span><span class="p">]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">&#39;peak_speed&#39;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span>
-    <span class="p">[</span><span class="s1">&#39;take&#39;</span><span class="p">,</span> <span class="s1">&#39;avatar&#39;</span><span class="p">,</span> <span class="s1">&#39;effector&#39;</span><span class="p">,</span> <span class="s1">&#39;start&#39;</span><span class="p">,</span> <span class="s1">&#39;duration&#39;</span><span class="p">,</span> <span class="s1">&#39;peak_speed&#39;</span><span class="p">,</span> <span class="s1">&#39;action&#39;</span><span class="p">,</span> <span class="s1">&#39;shape&#39;</span><span class="p">,</span> <span class="s1">&#39;cluster&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">12</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">g</span><span class="p">[</span><span class="n">g</span><span class="o">.</span><span class="n">original</span><span class="p">]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">'peak_speed'</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span>
+    <span class="p">[</span><span class="s1">'take'</span><span class="p">,</span> <span class="s1">'avatar'</span><span class="p">,</span> <span class="s1">'effector'</span><span class="p">,</span> <span class="s1">'start'</span><span class="p">,</span> <span class="s1">'duration'</span><span class="p">,</span> <span class="s1">'peak_speed'</span><span class="p">,</span> <span class="s1">'action'</span><span class="p">,</span> <span class="s1">'shape'</span><span class="p">,</span> <span class="s1">'cluster'</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">12</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1527,7 +1545,7 @@ By Tristan Harmel
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on 2026-12-07.
+  Last updated on 2026-12-19.
   <br/>
 </p>
   </div>

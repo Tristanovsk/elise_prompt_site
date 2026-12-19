@@ -31,7 +31,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
@@ -39,7 +39,7 @@
   <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script src="../_static/documentation_options.js?v=a2693998"></script>
-    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
@@ -51,7 +51,7 @@
     <link rel="prev" title="kinematics" href="elise_prompt.features.kinematics.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-    <meta name="docbuild:last-update" content="2026-12-07"/>
+    <meta name="docbuild:last-update" content="2026-12-19"/>
   </head>
   
   
@@ -178,13 +178,15 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">elise_prompt API</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="../api.html">API</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.paths.html">paths</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../api.html">API</a><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.paths.html">paths</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.paths.METADATA_FILE.html">METADATA_FILE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.paths.MEDIA_DIR.html">MEDIA_DIR</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.paths.OUTPUT_DIR.html">OUTPUT_DIR</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.paths.session_log.html">session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.skeleton.html">skeleton</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.skeleton.html">skeleton</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.BODY.html">BODY</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.ALL_BONES.html">ALL_BONES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.PARENT.html">PARENT</a></li>
@@ -193,26 +195,42 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.MASS_FRACTION.html">MASS_FRACTION</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.UP_AXIS.html">UP_AXIS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.skeleton.side.html">side</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.io.html">io</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.io.html">io</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.anonymize.html">anonymize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.export_avatars.html">export_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.list_avatars.html">list_avatars</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.read_header.html">read_header</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.read_take.html">read_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.io.to_frame.html">to_frame</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.session.html">session</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.session.html">session</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.LOG_CORRECTIONS.html">LOG_CORRECTIONS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.INTERFACES.html">INTERFACES</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.LOG_COLUMNS.html">LOG_COLUMNS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.apply_corrections.html">apply_corrections</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.attach_metadata.html">attach_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.capture_start.html">capture_start</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.check_log.html">check_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.list_takes.html">list_takes</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.load_metadata.html">load_metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.metadata_from_log.html">metadata_from_log</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.metadata_template.html">metadata_template</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.parse_take_name.html">parse_take_name</a></li>
-</ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.session.read_session_log.html">read_session_log</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.clean.html">clean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.media.html">media</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.media.find_recording.html">find_recording</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.media.loudness.html">loudness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.media.media_index.html">media_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.media.take_audio.html">take_audio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="elise_prompt.media.wav_info.html">wav_info</a></li>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.clean.html">clean</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.clean.html">clean</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.fill_gaps.html">fill_gaps</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.flag_glitches.html">flag_glitches</a></li>
@@ -222,14 +240,14 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.smooth.html">smooth</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.trim.html">trim</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.clean.window_length.html">window_length</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.pipeline.html">pipeline</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.pipeline.html">pipeline</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.pipeline.process_take.html">process_take</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.pipeline.Take.html">Take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 current active has-children"><a class="reference internal" href="elise_prompt.features.html">features</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active has-children"><a class="reference internal" href="elise_prompt.features.html">features</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.features.angular_speed.html">angular_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.features.body_coordinates.html">body_coordinates</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.features.derivative.html">derivative</a></li>
@@ -241,9 +259,9 @@
 <li class="toctree-l3 current active"><a class="current reference internal" href="#">quantity_of_motion</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.features.summary.html">summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.features.synchrony.html">synchrony</a></li>
-</ul>
+</ul><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.gestures.html">gestures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.gestures.html">gestures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.EFFECTOR_SETTINGS.html">EFFECTOR_SETTINGS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.CLUSTER_FEATURES.html">CLUSTER_FEATURES</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.action_type.html">action_type</a></li>
@@ -255,9 +273,9 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.relative_speed.html">relative_speed</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.segment.html">segment</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.gestures.shape.html">shape</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.dashboard.html">dashboard</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.dashboard.html">dashboard</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.AVATAR_COLORS.html">AVATAR_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.ACTION_COLORS.html">ACTION_COLORS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.avatar_color_map.html">avatar_color_map</a></li>
@@ -270,23 +288,23 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.synchrony_figure.html">synchrony_figure</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.take_dashboard.html">take_dashboard</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.dashboard.timeline_figure.html">timeline_figure</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.sonify.html">sonify</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.sonify.html">sonify</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.fm_voice.html">fm_voice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.gestures_to_midi.html">gestures_to_midi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.midi_to_hz.html">midi_to_hz</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.pluck.html">pluck</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.quantize.html">quantize</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.sonify.sonify_take.html">sonify_take</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.site.html">site</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.site.html">site</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.site.build_site.html">build_site</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.site.student_codes.html">student_codes</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.figures.html">figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.figures.html">figures</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.categories.html">categories</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.chronophotography.html">chronophotography</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.descriptor_map.html">descriptor_map</a></li>
@@ -297,13 +315,13 @@
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.spectrogram.html">spectrogram</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.synchrony.html">synchrony</a></li>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.figures.timeline.html">timeline</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.cli.html">cli</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="elise_prompt.cli.html">cli</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="elise_prompt.cli.main.html">main</a></li>
-</ul>
+</ul><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
-</ul>
+</ul><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary>
 </details></li>
 </ul>
 
@@ -634,7 +652,7 @@ By Tristan Harmel
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on 2026-12-07.
+  Last updated on 2026-12-19.
   <br/>
 </p>
   </div>

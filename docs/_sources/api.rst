@@ -14,6 +14,7 @@ Reading, metadata and cleaning:
    elise_prompt.skeleton
    elise_prompt.io
    elise_prompt.session
+   elise_prompt.media
    elise_prompt.clean
    elise_prompt.pipeline
 
