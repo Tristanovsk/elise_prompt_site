@@ -100,8 +100,22 @@ holds one folder per group with the video of each scene (`Groupe4_SCENE_12.mp4` 
 Motive and the room recording of the group (`220126_120646_TrMic.WAV`, 48 kHz stereo, no recording for G5).
 {func}`~elise_prompt.media.media_index` lists them. The WAV files of the recorder hold their start time (Broadcast WAV
 `bext` chunk), so that {func}`~elise_prompt.media.take_audio` cuts the part of a recording that matches a take from its
-capture start. The clocks of the recorder and of the Motive computer are not synchronized, and the alignment has not
-been checked yet: see {mod}`elise_prompt.media`.
+capture start.
+
+The clocks of the recorder and of the Motive computer are not synchronized. The scene videos hold both the movement
+and the sound, and link the two clocks:
+
+- {func}`~elise_prompt.media.locate_audio` finds the sound track of a video in the room recording (GCC-PHAT on 20 s
+  windows, which agree within 10 to 40 ms): start of the video on the recorder clock;
+- {func}`~elise_prompt.media.video_lag` fits the motion of the video by cells of the image
+  ({func}`~elise_prompt.media.video_motion`) to the quantity of motion of the take: start of the video in the take.
+
+In the four takes of 22 January 2026 with a room recording (G4 1.2, G4 2.2, G6 1.2, G6 2.2), the recorder clock is
+2.2 s behind Motive. This is {data}`~elise_prompt.media.RECORDER_LAG_S`, the default `lag` of `take_audio` (pass
+`lag=0` for the clocks as they are). {data}`~elise_prompt.media.VIDEO_LAGS` holds the start of each video in its take;
+G5 has no room recording, and {func}`~elise_prompt.media.take_video_audio` gives its sound from the videos. Both values
+hold for the session of 22 January 2026 only: the clocks are set by hand, so measure them again for a new session with
+`elise-prompt align` (reads every take and video; needs ffmpeg).
 
 ```python
 from elise_prompt import list_takes, media
@@ -112,6 +126,10 @@ t = takes.iloc[0]
 rec = media.find_recording(t.start, t.duration_s, index)
 time, x, sr = media.take_audio(rec.path, t.start, t.duration_s, pad=5)
 time_db, level = media.loudness(x, sr)        # room level in dBFS, 10 values per second
+```
+
+```bash
+elise-prompt align -o align.csv   # video lag and recorder clock of each take with a video
 ```
 
 ## Per-student files and metadata
